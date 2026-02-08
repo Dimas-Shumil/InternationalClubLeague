@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -969,15 +969,12 @@ main {
     gap: 16px;
   }
   .section-double__left-block:nth-child(1) {
-    width: -moz-fit-content;
     width: fit-content;
   }
   .section-double__left-block:nth-child(2) {
-    width: -moz-fit-content;
     width: fit-content;
   }
   .section-double__left-block:nth-child(3) {
-    width: -moz-fit-content;
     width: fit-content;
   }
   .section-double__left-block h3 {
@@ -1148,8 +1145,7 @@ main {
   width: 36px;
   height: 48px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: all 0.4s ease;
   opacity: 0.8;
 }
@@ -1170,8 +1166,7 @@ main {
 .files .files__protocoles-container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  -moz-column-gap: 60px;
-       column-gap: 60px;
+  column-gap: 60px;
   row-gap: 12px;
 }
 .files .files__protocoles-element {
@@ -1261,8 +1256,7 @@ main {
   width: 36px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: all 0.4s ease;
   opacity: 0.8;
 }
@@ -1308,8 +1302,7 @@ main {
   }
   .files .files__protocoles-container {
     grid-template-columns: repeat(3, 1fr);
-    -moz-column-gap: 40px;
-         column-gap: 40px;
+    column-gap: 40px;
     row-gap: 12px;
   }
   .files .files__protocoles-element {
@@ -1348,8 +1341,7 @@ main {
   }
   .files .files__protocoles-container {
     grid-template-columns: repeat(2, 1fr);
-    -moz-column-gap: 30px;
-         column-gap: 30px;
+    column-gap: 30px;
     row-gap: 8px;
   }
   .files .files__protocoles-element:nth-child(21), .files .files__protocoles-element:nth-child(22), .files .files__protocoles-element:nth-child(23), .files .files__protocoles-element:nth-child(24) {
@@ -1397,8 +1389,7 @@ main {
   }
   .files .files__protocoles-container {
     grid-template-columns: 1fr;
-    -moz-column-gap: 0;
-         column-gap: 0;
+    column-gap: 0;
     row-gap: 4px;
   }
   .files .files__protocoles-element a {

@@ -192,7 +192,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: 64px;
-    margin-top: 208px;
+    margin-top: 200px;
 
     .pretitle {
         width: 100%;
@@ -210,7 +210,7 @@ main {
                 font-weight: 700;
                 font-size: 24px;
                 line-height: 32px;
-                letter-spacing: 0.2px;
+                letter-spacing: 0.3px;
                 color: $black;
                 text-transform: uppercase;
             }
@@ -286,6 +286,7 @@ main {
         display: flex;
         flex-direction: column;
         gap: 80px;
+        margin-top: 3px;
 
         &__name {
             h3 {
@@ -304,7 +305,7 @@ main {
             display: flex;
             justify-content: center;
             gap: 70px;
-            margin-right: 300px;
+            margin-right: 320px;
 
             &-block {
                 display: flex;
@@ -1000,7 +1001,7 @@ main {
     width: 100%;
     max-width: 1720px;
     gap: 64px;
-    margin-top: 64px;
+    margin-top: 68px;
 
     &__president {
         max-width: 70%;
@@ -1013,7 +1014,7 @@ main {
             font-family: $Oswald;
             font-size: 36px;
             line-height: 44px;
-            letter-spacing: 0%;
+            letter-spacing: 0.4px;
             text-transform: uppercase;
             color: $red;
         }
@@ -1034,13 +1035,14 @@ main {
                 display: flex;
                 flex-direction: column;
                 gap: 32px;
+                margin-top: -8px;
 
                 h4 {
                     font-family: $inter;
                     font-weight: 700;
                     font-size: 24px;
                     line-height: 32px;
-                    letter-spacing: 0%;
+                    letter-spacing: 0.6px;
                     text-transform: uppercase;
                     color: $black;
                 }
@@ -1052,6 +1054,7 @@ main {
                     line-height: 28px;
                     letter-spacing: 0%;
                     color: #8C8C8C;
+                    margin-top: 0;
                 }
             }
         }
@@ -1068,7 +1071,7 @@ main {
             display: flex;
             flex-direction: column;
             gap: 48px;
-
+            
             h4 {
                 font-family: $Oswald;
                 font-weight: 500;
@@ -1077,11 +1080,13 @@ main {
                 letter-spacing: 0%;
                 text-transform: uppercase;
                 color: $red;
+                margin-top: -8px;
             }
-
+            
             &-block {
                 display: flex;
-                flex-direction: column;
+                flex-direction: column;;
+                margin-top: 8px;
 
                 p {
                     font-family: $inter;
@@ -1114,11 +1119,15 @@ main {
                 letter-spacing: 0%;
                 text-transform: uppercase;
                 color: #BF9932;
+                margin-left: 48px;
+                margin-top: -8px;
             }
 
             &-block {
                 display: flex;
                 flex-direction: column;
+                margin-top: 8px;
+                margin-left: 48px;
 
                 p {
                     font-family: $inter;
@@ -1735,14 +1744,14 @@ main {
             font-family: $Oswald;
             font-size: 36px;
             line-height: 44px;
-            letter-spacing: 0%;
+            letter-spacing: 0.3px;
             text-transform: uppercase;
             color: $red;
         }
 
         &-ul {
             display: flex;
-            gap: 46px;
+            gap: 40px;
 
             li {
                 list-style: none;

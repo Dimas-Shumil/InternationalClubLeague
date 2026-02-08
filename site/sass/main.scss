@@ -213,14 +213,14 @@ main {
                 font-weight: 500;
                 font-size: 24px;
                 line-height: 32px;
-                letter-spacing: 0%;
+                letter-spacing: 0.7px;
                 vertical-align: middle;
                 text-transform: uppercase;
                 font-family: $Oswald;
 
                 &:first-child {
                     position: absolute;
-                    top: 0;
+                    top: 4px;
                 }
 
                 &:last-child {
@@ -243,6 +243,14 @@ main {
                     align-items: center;
                     gap: 32px;
 
+                    &:nth-child(2) {
+                        margin-top: 16px;
+                    }
+
+                     &:nth-child(3) {
+                        margin-top: -8px;
+                    }
+
                     img {
                         display: block;
                         width: 32px;
@@ -254,7 +262,7 @@ main {
                         font-weight: 500;
                         font-size: 24px;
                         line-height: 32px;
-                        letter-spacing: 0%;
+                        letter-spacing: 0.4px;
                         vertical-align: middle;
                         text-transform: uppercase;
                         font-family: $Oswald;
@@ -1264,17 +1272,6 @@ main {
                 background-color: #F5F5F7 !important;
                 border-radius: 8px;
 
-                // h3 {
-                //     font-family: $Oswald;
-                //     font-weight: 600;
-                //     font-size: 20px;
-                //     line-height: 28px;
-                //     letter-spacing: 0%;
-                //     text-align: center;
-                //     text-transform: uppercase;
-                //     margin-bottom: 20px;
-                // }
-
                 &-blocks {
                     width: 100%;
                     height: auto;
@@ -2105,7 +2102,8 @@ main {
             }
 
             .arrow {
-                width: 50px !important;
+                width: 72px;
+                height: 32px;
             }
 
             .arrow-prev1::before,
@@ -2469,9 +2467,21 @@ main {
     .allrussian {
         padding: 0 40px;
 
+        &-footer {
+            width: 100%;
+        }
+
         .arrow {
             width: 72px;
             height: 32px;
+        }
+
+        .arrow-prev2::before {
+            font-size: 28px;
+        }
+
+        .arrow-next2::before {
+            font-size: 28px;
         }
     }
 }
@@ -2517,6 +2527,16 @@ main {
                 width: 52px;
                 height: 24px;
                 border-radius: 4px;
+            }
+
+            .arrow-prev2::before {
+                font-size: 17px;
+                margin-top: 2px;
+            }
+
+            .arrow-next2::before{
+                font-size: 17px;
+                margin-top: 2px;
             }
         }
 
@@ -2922,6 +2942,14 @@ main {
             width: 72px;
             height: 32px;
         }
+
+        .arrow-prev3::before {
+            font-size: 28px;
+        }
+
+        .arrow-next3::before {
+            font-size: 28px;
+        }
     }
 }
 
@@ -3041,6 +3069,16 @@ main {
             .arrow {
                 width: 52px;
                 height: 24px;
+            }
+
+            .arrow-prev3::before {
+                font-size: 17px;
+                margin-top: 2px;
+            }
+
+            .arrow-next3::before{
+                font-size: 17px;
+                margin-top: 2px;
             }
         }
 
@@ -3292,6 +3330,14 @@ main {
             width: 72px;
             height: 32px;
         }
+
+        .arrow-prev4::before {
+            font-size: 28px;
+        }
+
+        .arrow-next4::before {
+            font-size: 28px;
+        }
     }
 }
 
@@ -3338,6 +3384,16 @@ main {
                 width: 52px;
                 height: 24px;
             }
+
+            .arrow-prev4::before {
+                font-size: 17px;
+                margin-top: 2px;
+            }
+
+            .arrow-next4::before{
+                font-size: 17px;
+                margin-top: 2px;
+            }
         }
 
         h3 {
@@ -3373,7 +3429,7 @@ main {
                 }
 
                 .news__text {
-                    // font-family: DM Sans;
+                    font-family: sans-serif;
                     font-weight: 700;
                     font-size: 12px;
                     line-height: 20px;
@@ -3381,7 +3437,7 @@ main {
                 }
 
                 .news__date {
-                    font-family: DM Sans;
+                    font-family: sans-serif;
                     font-weight: 500;
                     font-size: 14px;
                     line-height: 18px;

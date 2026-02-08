@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -886,8 +886,7 @@ body {
 .main-clubs1 .clubs-list1 .clubs-list1_left .clubs-list1_left-russia img {
   width: 32px;
   height: 32px;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
   display: block;
 }
 .main-clubs1 .clubs-list1 .clubs-list1_left .clubs-list1_left-russia .clubs-list1_left-russia_name {
@@ -928,14 +927,6 @@ body {
   background-color: #F5F5F7;
   font-family: "inter";
   border-radius: 8px;
-}
-.main-clubs1 .clubs-list1 .clubs-list1_left .clubs-list1_left-search .search-input::-moz-placeholder {
-  color: #262626;
-  font-family: sans-serif;
-  font-weight: 600;
-  font-size: 16px;
-  line-height: 20px;
-  letter-spacing: 0.38px;
 }
 .main-clubs1 .clubs-list1 .clubs-list1_left .clubs-list1_left-search .search-input::placeholder {
   color: #262626;
@@ -1041,9 +1032,6 @@ body {
     font-size: 15px;
     padding: 14px 20px 14px 48px;
   }
-  .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::-moz-placeholder {
-    font-size: 13px;
-  }
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::placeholder {
     font-size: 13px;
   }
@@ -1076,9 +1064,6 @@ body {
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input {
     font-size: 14px;
     padding: 12px 16px 12px 44px;
-  }
-  .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::-moz-placeholder {
-    font-size: 12px;
   }
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::placeholder {
     font-size: 12px;
@@ -1116,9 +1101,6 @@ body {
     font-size: 13px;
     padding: 11px 14px 11px 40px;
   }
-  .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::-moz-placeholder {
-    font-size: 11px;
-  }
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::placeholder {
     font-size: 11px;
   }
@@ -1144,9 +1126,6 @@ body {
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input {
     font-size: 15px;
     padding: 14px 20px 14px 48px;
-  }
-  .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::-moz-placeholder {
-    font-size: 13px;
   }
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::placeholder {
     font-size: 13px;
@@ -1180,9 +1159,6 @@ body {
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input {
     font-size: 14px;
     padding: 12px 16px 12px 44px;
-  }
-  .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::-moz-placeholder {
-    font-size: 12px;
   }
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::placeholder {
     font-size: 12px;
@@ -1219,9 +1195,6 @@ body {
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input {
     font-size: 13px;
     padding: 11px 14px 11px 40px;
-  }
-  .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::-moz-placeholder {
-    font-size: 11px;
   }
   .main-clubs1 .clubs-list1 .clubs-list1_left-search .search-input::placeholder {
     font-size: 11px;

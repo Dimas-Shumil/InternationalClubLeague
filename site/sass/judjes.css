@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -840,8 +840,7 @@ body {
   width: 36px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: all 0.4s ease;
   opacity: 0.8;
 }

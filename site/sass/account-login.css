@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -790,11 +790,11 @@ main {
 }
 
 .auth {
-  width: 420px;
+  width: 406px;
   margin: 0 auto;
   border-radius: 4px;
   padding: 32px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #E1E8F0;
 }
 
 .auth__register {
@@ -804,12 +804,13 @@ main {
   gap: 8px;
   font-weight: 500;
   font-size: 16px;
-  font-family: "inter";
+  font-family: sans-serif;
   line-height: 20px;
-  letter-spacing: 0.38px;
+  letter-spacing: 1.3px;
   text-align: right;
   color: #ED1C24;
   margin-bottom: 32px;
+  margin-top: 0;
   cursor: pointer;
   transition: all 0.45s ease;
 }
@@ -831,7 +832,7 @@ main {
   font-weight: 500;
   font-size: 20px;
   line-height: 28px;
-  letter-spacing: 0px;
+  letter-spacing: 1px;
   vertical-align: middle;
   color: #262626;
   margin-bottom: 24px;
@@ -859,11 +860,15 @@ main {
   font-size: 16px;
   line-height: 24px;
   border-radius: 6px;
-  border: 1px solid #ddd;
+  background-color: #f5f5f7;
+  border: 1px solid #8C8C8C;
 }
 .field input:focus {
   outline: none;
   border-color: #E1E8F0;
+}
+.field input::placeholder {
+  color: #8C8C8C;
 }
 
 .field--password {
@@ -899,21 +904,22 @@ main {
 .remember__toggle {
   width: 36px;
   height: 20px;
-  background: #ddd;
+  background: #F5F5F7;
   border-radius: 20px;
   position: relative;
-  transition: background 0.2s;
+  transition: all 0.2s ease-in-out;
+  border: 0.5px solid #8C8C8C;
 }
 .remember__toggle::after {
   content: "";
   position: absolute;
   width: 16px;
   height: 16px;
-  top: 2px;
+  top: 1px;
   left: 2px;
   background: #fff;
   border-radius: 50%;
-  transition: transform 0.2s;
+  transition: transform 0.2s ease;
 }
 .remember.is-active .remember__toggle {
   background: #1e88e5;
@@ -932,12 +938,13 @@ main {
 
 .btn {
   width: 100%;
-  height: 44px;
+  height: 36px;
   border-radius: 6px;
   border: none;
-  font-size: 15px;
+  font-size: 16px;
   cursor: pointer;
   transition: all 0.45s ease;
+  font-family: sans-serif;
 }
 .btn:hover {
   background: #0577B6;
@@ -954,6 +961,7 @@ main {
   background: #0080C7;
   color: #fff;
   margin-bottom: 16px;
+  letter-spacing: 1.1px;
 }
 .btn--yandex {
   background: #222;
@@ -961,8 +969,9 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 16px;
   margin-top: 16px;
+  font-size: 12px;
 }
 .btn--yandex:hover {
   background-color: #313131;
@@ -1098,6 +1107,7 @@ main {
   .section-login .auth .remember__toggle {
     width: 32px;
     height: 18px;
+    color: pink;
   }
   .section-login .auth .remember__toggle::after {
     width: 14px;
@@ -1159,8 +1169,7 @@ main {
 }
 .coonect-img img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .coonect-text {
   display: flex;
@@ -1190,7 +1199,6 @@ main {
 }
 .coonect-text a {
   border-radius: 4px;
-  width: -moz-fit-content;
   width: fit-content;
   padding: 16px;
   color: #ED1C24;
@@ -1250,8 +1258,7 @@ main {
     line-height: 56px;
     margin: 0;
     word-break: break-word;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
   }
   .coonect-text a {
     font-size: 18px;

@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -932,7 +932,6 @@ main {
   flex-shrink: 0;
 }
 .pers-acc .form .submit {
-  width: -moz-fit-content;
   width: fit-content;
   padding: 8px 16px;
   background: #ED1C24;
@@ -965,14 +964,6 @@ main {
   padding: 9px 28px 9px;
   border: 1px solid #E1E8F0;
   color: #8C8C8C;
-}
-.pers-acc .form .field input::-moz-placeholder {
-  color: #8C8C8C;
-  font-family: "inter";
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 24px;
-  letter-spacing: 0%;
 }
 .pers-acc .form .field input::placeholder {
   color: #8C8C8C;

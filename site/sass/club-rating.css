@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -886,8 +886,7 @@ main {
   width: 118px;
   height: 118px;
   border-radius: 50%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   flex-shrink: 0;
   display: block;
 }
@@ -910,9 +909,7 @@ main {
   font-size: 16px;
   line-height: 24px;
   color: rgba(38, 38, 38, 0.6);
-  -webkit-user-select: text;
-     -moz-user-select: text;
-          user-select: text;
+  user-select: text;
 }
 .section-one .country {
   display: flex;
@@ -923,8 +920,7 @@ main {
 .section-one .country__flag {
   width: 50px;
   height: 34px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-radius: 2px;
   flex-shrink: 0;
 }
@@ -946,7 +942,6 @@ main {
   line-height: 20px;
   letter-spacing: 0.38px;
   transition: all 0.3s ease;
-  width: -moz-fit-content;
   width: fit-content;
   align-self: center;
   border-radius: 8px;
@@ -955,8 +950,7 @@ main {
   width: 24px;
   height: auto;
   display: block;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .load-more-btn:hover {
   background-color: #313131;
@@ -1041,7 +1035,6 @@ main {
     padding-left: 0;
   }
   .section-one .rating-table {
-    width: -moz-fit-content;
     width: fit-content;
     min-width: 900px;
     margin: 0;
@@ -1083,7 +1076,6 @@ main {
     text-align: left;
   }
   .section-one .rating-table {
-    width: -moz-fit-content;
     width: fit-content;
     min-width: 800px;
     max-width: 100%;
@@ -1157,7 +1149,6 @@ main {
     text-align: left;
   }
   .section-one .rating-table {
-    width: -moz-fit-content;
     width: fit-content;
     min-width: 500px;
     font-size: 12px;

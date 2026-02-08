@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -903,8 +903,7 @@ main {
 }
 .input-wrapper__container .clubs-list1_left-russia img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 48px;
   height: auto;
 }
@@ -1040,9 +1039,6 @@ main {
     background-size: 14px;
     background-position: 10px center;
   }
-  .input-wrapper__container .clubs-list1_left-search .search-input::-moz-placeholder {
-    font-size: 12px;
-  }
   .input-wrapper__container .clubs-list1_left-search .search-input::placeholder {
     font-size: 12px;
   }
@@ -1139,8 +1135,7 @@ main {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .section-two__container .clubs-table__rank {
   font-weight: 500;
@@ -1178,8 +1173,7 @@ main {
 }
 .section-two__container .section-two__block img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 198px;
   height: auto;
 }
@@ -1227,8 +1221,7 @@ main {
   width: 36px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: all 0.4s ease;
   opacity: 0.8;
 }
@@ -1427,8 +1420,7 @@ main {
 }
 .coonect-img img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .coonect-text {
   display: flex;
@@ -1458,7 +1450,6 @@ main {
 }
 .coonect-text a {
   border-radius: 4px;
-  width: -moz-fit-content;
   width: fit-content;
   padding: 16px;
   color: #ED1C24;
@@ -1518,8 +1509,7 @@ main {
     line-height: 56px;
     margin: 0;
     word-break: break-word;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
   }
   .coonect-text a {
     font-size: 18px;

@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -752,8 +752,7 @@ main {
   width: 36px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: all 0.4s ease;
   opacity: 0.8;
 }
@@ -1299,9 +1298,6 @@ main {
   background-repeat: no-repeat;
   background-position: right 16px center;
 }
-.section-two__filters input::-moz-placeholder, .section-two__filters select::-moz-placeholder {
-  padding-left: 0px;
-}
 .section-two__filters input::placeholder,
 .section-two__filters select::placeholder {
   padding-left: 0px;
@@ -1382,8 +1378,7 @@ main {
   display: block;
   width: 32px;
   height: 32px;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .section-two .events-table thead .first-th span,
 .section-two .events-table thead .last-th span {
@@ -1438,9 +1433,6 @@ main {
     background-position: right 12px center;
     padding-right: 36px;
   }
-  .section-two__filters input::-moz-placeholder, .section-two__filters select::-moz-placeholder {
-    font-size: 13px;
-  }
   .section-two__filters input::placeholder,
   .section-two__filters select::placeholder {
     font-size: 13px;
@@ -1475,9 +1467,6 @@ main {
     background-size: 16px;
     background-position: right 12px center;
     padding-right: 36px;
-  }
-  .section-two__filters input::-moz-placeholder, .section-two__filters select::-moz-placeholder {
-    font-size: 13px;
   }
   .section-two__filters input::placeholder,
   .section-two__filters select::placeholder {
@@ -1575,9 +1564,6 @@ main {
     padding: 6px 12px;
     padding-right: 32px;
   }
-  .section-two__filters input::-moz-placeholder, .section-two__filters select::-moz-placeholder {
-    font-size: 12px;
-  }
   .section-two__filters input::placeholder,
   .section-two__filters select::placeholder {
     font-size: 12px;
@@ -1622,9 +1608,6 @@ main {
     background-size: 14px;
     background-position: right 10px center;
   }
-  .section-two__filters input::-moz-placeholder, .section-two__filters select::-moz-placeholder {
-    font-size: 11px;
-  }
   .section-two__filters input::placeholder,
   .section-two__filters select::placeholder {
     font-size: 11px;
@@ -1656,7 +1639,7 @@ main {
     font-size: 11px;
   }
 }
-@media (min-resolution: 192dpi) {
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
   .section-two .events-table tr {
     border-width: 0.5px;
   }
@@ -1678,8 +1661,7 @@ main {
 }
 .section-timer__img img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 67px;
   height: auto;
 }
@@ -1834,7 +1816,6 @@ main {
     line-height: 20px;
   }
   .section-timer .timer-container {
-    width: -moz-fit-content;
     width: fit-content;
   }
   .section-timer .timer-date {

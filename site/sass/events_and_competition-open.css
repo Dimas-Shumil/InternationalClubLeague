@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -1007,8 +1007,7 @@ main {
   width: 150px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .section-gemeral__file a {
   text-decoration: none;
@@ -1042,8 +1041,7 @@ main {
   width: 36px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: all 0.4s ease;
   opacity: 0.8;
 }
@@ -1369,14 +1367,12 @@ main {
   gap: 8px;
   padding: 16px;
   border: 1px solid #8C8C8C;
-  width: -moz-fit-content;
   width: fit-content;
   border-radius: 6px;
 }
 .section-one__text .section-one__inner-area .section-one__area img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 20px;
   height: auto;
   margin-top: -5px;
@@ -1392,7 +1388,6 @@ main {
 }
 .section-one__text .registration-link {
   padding: 8px 16px;
-  width: -moz-fit-content;
   width: fit-content;
   background-color: #0080C7;
   white-space: nowrap;
@@ -1421,7 +1416,6 @@ main {
 }
 .section-one__text .section-one__bonus {
   padding: 8px 16px;
-  width: -moz-fit-content;
   width: fit-content;
   display: flex;
   align-items: center;
@@ -1431,8 +1425,7 @@ main {
 }
 .section-one__text .section-one__bonus img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 98px;
   height: 54px;
 }
@@ -1451,8 +1444,7 @@ main {
 }
 .section-one__adv img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 515px;
   height: auto;
 }

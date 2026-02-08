@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -814,8 +814,7 @@ main {
   width: 32px;
   height: auto;
   display: block;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .section-one__block p {
   font-family: "inter";
@@ -912,7 +911,6 @@ main {
   cursor: pointer;
 }
 .section-one__block .list-socmedia-ul li a img {
-  width: -moz-fit-content;
   width: fit-content;
   height: auto;
   display: block;
@@ -1190,8 +1188,7 @@ main {
   padding: 0 16px;
 }
 .partner-link img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   display: block;
   width: 96px;
   height: auto;
@@ -1633,8 +1630,7 @@ main {
 }
 .coonect-img img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .coonect-text {
   display: flex;
@@ -1665,7 +1661,6 @@ main {
 }
 .coonect-text a {
   border-radius: 4px;
-  width: -moz-fit-content;
   width: fit-content;
   padding: 16px;
   color: #ED1C24;
@@ -1725,8 +1720,7 @@ main {
     line-height: 56px;
     margin: 0;
     word-break: break-word;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
   }
   .coonect-text a {
     font-size: 18px;

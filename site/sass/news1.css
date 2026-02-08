@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -794,7 +794,6 @@ main {
   justify-content: space-between;
 }
 .section-one__general {
-  width: -moz-fit-content;
   width: fit-content;
   max-width: 1138px;
   height: auto;
@@ -806,7 +805,6 @@ main {
   align-items: center;
 }
 .section-one .allnews-btn {
-  width: -moz-fit-content;
   width: fit-content;
   justify-self: center;
   display: flex;
@@ -826,8 +824,7 @@ main {
 .section-one .allnews-btn img {
   width: 9px;
   height: auto;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
   display: block;
 }
 .section-one .allnews-btn:hover {
@@ -872,8 +869,7 @@ main {
   width: 100%;
   height: auto;
   max-height: 639px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .section-one .general__top-part h5 {
   font-family: "inter";
@@ -896,7 +892,6 @@ main {
   line-height: 24px;
 }
 .section-one__blocks {
-  width: -moz-fit-content;
   width: fit-content;
   max-width: 408px;
   display: flex;
@@ -927,10 +922,8 @@ main {
   display: block;
   width: auto;
   height: 160px;
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center 75%;
-     object-position: center 75%;
+  object-fit: cover;
+  object-position: center 75%;
 }
 .section-one__blocks__item .blocks__item-container {
   display: flex;

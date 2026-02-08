@@ -59,8 +59,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -618,14 +617,14 @@ main {
   font-weight: 500;
   font-size: 24px;
   line-height: 32px;
-  letter-spacing: 0%;
+  letter-spacing: 0.7px;
   vertical-align: middle;
   text-transform: uppercase;
   font-family: "Oswald";
 }
 .hero__wrapper .hero__secondary-stat p:first-child {
   position: absolute;
-  top: 0;
+  top: 4px;
 }
 .hero__wrapper .hero__secondary-stat p:last-child {
   margin-top: 56px;
@@ -644,6 +643,12 @@ main {
   align-items: center;
   gap: 32px;
 }
+.hero__wrapper .hero__features-list ul li:nth-child(2) {
+  margin-top: 16px;
+}
+.hero__wrapper .hero__features-list ul li:nth-child(3) {
+  margin-top: -8px;
+}
 .hero__wrapper .hero__features-list ul li img {
   display: block;
   width: 32px;
@@ -654,7 +659,7 @@ main {
   font-weight: 500;
   font-size: 24px;
   line-height: 32px;
-  letter-spacing: 0%;
+  letter-spacing: 0.4px;
   vertical-align: middle;
   text-transform: uppercase;
   font-family: "Oswald";
@@ -712,8 +717,7 @@ main {
     display: grid;
     grid-template-columns: 1fr 406px;
     grid-template-areas: "title stat" "image stat";
-    -moz-column-gap: 40px;
-         column-gap: 40px;
+    column-gap: 40px;
     align-items: start;
     position: relative;
   }
@@ -756,8 +760,7 @@ main {
     display: grid;
     grid-template-columns: 1fr 406px;
     grid-template-areas: "title stat" "image stat";
-    -moz-column-gap: 40px;
-         column-gap: 40px;
+    column-gap: 40px;
     align-items: start;
     position: relative;
   }
@@ -800,8 +803,7 @@ main {
     display: grid;
     grid-template-columns: 1fr 406px;
     grid-template-areas: "title stat" "image stat";
-    -moz-column-gap: 40px;
-         column-gap: 40px;
+    column-gap: 40px;
     align-items: start;
     position: relative;
   }
@@ -1076,8 +1078,7 @@ main {
   display: inline-block;
   width: 249px;
   height: 371px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   margin-top: 16px;
 }
 .mission__wrapper .mission__president-info {
@@ -1135,8 +1136,7 @@ main {
 }
 .mission__wrapper .mission__president.mobile .mission__president-img.mobile img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 120px;
   height: auto;
   border-radius: 8px;
@@ -1241,8 +1241,7 @@ main {
 }
 .mission__wrapper .mission__countries-blocks img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 100%;
   height: auto;
 }
@@ -1322,8 +1321,7 @@ main {
     max-width: 105px !important;
     height: 70px !important;
     aspect-ratio: 1/1;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
   }
   .mission__countries .country-btn {
     padding: 12px 40px;
@@ -1392,8 +1390,7 @@ main {
     max-width: 105px !important;
     height: 70px !important;
     aspect-ratio: 1/1;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
   }
   .mission__wrapper .mission__countries .country-btn {
     padding: 12px 40px;
@@ -1428,8 +1425,7 @@ main {
   .mission .mission__wrapper .mission__left .mission__president.mobile .mission__president-img.mobile img {
     width: 100px;
     height: 100px;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
     border-radius: 8px;
     flex-shrink: 0;
   }
@@ -1511,8 +1507,7 @@ main {
     width: 100% !important;
     height: auto !important;
     aspect-ratio: 1/1;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
     padding: 4px;
     background: white;
     border-radius: 4px;
@@ -1629,8 +1624,7 @@ main {
   .mission__wrapper .mission__countries-blocks img {
     width: 40px;
     height: 40px;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
     padding: 2px;
     padding: 0;
   }
@@ -1680,8 +1674,7 @@ main {
   .mission__wrapper .mission__countries-blocks img {
     width: 40px;
     height: 40px;
-    -o-object-fit: contain;
-       object-fit: contain;
+    object-fit: contain;
     padding: 2px;
     padding: 0;
   }
@@ -1747,13 +1740,11 @@ main {
 .events .events-mobile_inner-element img {
   display: block;
   width: 74px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .events .events-mobile_inner-element_text h6 {
   padding: 4px;
-  width: -moz-fit-content;
   width: fit-content;
   background-color: #F5F5F7;
   font-family: sans-serif;
@@ -1778,7 +1769,6 @@ main {
   background-color: #262626;
   text-decoration: none;
   display: flex;
-  width: -moz-fit-content;
   width: fit-content;
   align-items: center;
   padding: 4px 8px;
@@ -1787,8 +1777,7 @@ main {
   width: 19px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .events .events-mobile_inner .events-mobile_link p {
   color: #E1E8F0;
@@ -1821,7 +1810,6 @@ main {
   padding: 4px 18px;
   color: #EBEEF3;
   border: 1px solid #EBEEF3;
-  width: -moz-fit-content;
   width: fit-content;
   margin-top: 26px;
   font-family: "inter";
@@ -1910,7 +1898,6 @@ main {
   display: flex;
   align-items: center;
   gap: 45px;
-  width: -moz-fit-content;
   width: fit-content;
 }
 .events .arrow {
@@ -2168,7 +2155,8 @@ main {
     gap: 20px;
   }
   .events .events-footer .arrow {
-    width: 50px !important;
+    width: 72px;
+    height: 32px;
   }
   .events .events-footer .arrow-prev1::before,
   .events .events-footer .arrow-next1::before {
@@ -2284,7 +2272,6 @@ main {
   border: 1px solid #8C8C8C;
   padding: 10px;
   border-radius: 3px;
-  width: -moz-fit-content;
   width: fit-content;
   white-space: nowrap;
   margin-top: 16px;
@@ -2465,9 +2452,18 @@ main {
   .allrussian {
     padding: 0 40px;
   }
+  .allrussian-footer {
+    width: 100%;
+  }
   .allrussian .arrow {
     width: 72px;
     height: 32px;
+  }
+  .allrussian .arrow-prev2::before {
+    font-size: 28px;
+  }
+  .allrussian .arrow-next2::before {
+    font-size: 28px;
   }
 }
 @media (max-width: 768px) {
@@ -2506,6 +2502,14 @@ main {
     width: 52px;
     height: 24px;
     border-radius: 4px;
+  }
+  .allrussian-footer .arrow-prev2::before {
+    font-size: 17px;
+    margin-top: 2px;
+  }
+  .allrussian-footer .arrow-next2::before {
+    font-size: 17px;
+    margin-top: 2px;
   }
   .allrussian .swiper2 {
     height: 300px;
@@ -2652,7 +2656,6 @@ main {
   border: 1px solid #8C8C8C;
   padding: 10px;
   border-radius: 3px;
-  width: -moz-fit-content;
   width: fit-content;
   white-space: nowrap;
   margin-top: 16px;
@@ -2836,6 +2839,12 @@ main {
     width: 72px;
     height: 32px;
   }
+  .international .arrow-prev3::before {
+    font-size: 28px;
+  }
+  .international .arrow-next3::before {
+    font-size: 28px;
+  }
 }
 @media (max-width: 768px) {
   .international {
@@ -2934,6 +2943,14 @@ main {
     width: 52px;
     height: 24px;
   }
+  .international .international-footer .arrow-prev3::before {
+    font-size: 17px;
+    margin-top: 2px;
+  }
+  .international .international-footer .arrow-next3::before {
+    font-size: 17px;
+    margin-top: 2px;
+  }
   .international h3 {
     font-family: "Oswald";
     font-weight: 700;
@@ -3001,8 +3018,7 @@ main {
   background-color: #F5F5F7;
 }
 .news .news__image {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   display: block;
   width: 100%;
   height: auto;
@@ -3067,8 +3083,7 @@ main {
   display: block;
   width: 31px;
   height: auto;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .news__footer .events-btn:hover {
   background-color: #313131;
@@ -3144,6 +3159,12 @@ main {
     width: 72px;
     height: 32px;
   }
+  .news .arrow-prev4::before {
+    font-size: 28px;
+  }
+  .news .arrow-next4::before {
+    font-size: 28px;
+  }
 }
 @media (max-width: 768px) {
   .news {
@@ -3182,6 +3203,14 @@ main {
     width: 52px;
     height: 24px;
   }
+  .news .news__footer .arrow-prev4::before {
+    font-size: 17px;
+    margin-top: 2px;
+  }
+  .news .news__footer .arrow-next4::before {
+    font-size: 17px;
+    margin-top: 2px;
+  }
   .news h3 {
     font-family: "Oswald";
     font-weight: 700;
@@ -3211,13 +3240,14 @@ main {
     letter-spacing: 0%;
   }
   .news .swiper4 .swiper-slide .news__text {
+    font-family: sans-serif;
     font-weight: 700;
     font-size: 12px;
     line-height: 20px;
     letter-spacing: 0%;
   }
   .news .swiper4 .swiper-slide .news__date {
-    font-family: DM Sans;
+    font-family: sans-serif;
     font-weight: 500;
     font-size: 14px;
     line-height: 18px;

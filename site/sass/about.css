@@ -58,8 +58,7 @@ body {
 .header__top img {
   width: 28px;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: auto;
 }
 .header__top .header__account-text.mobile {
@@ -399,6 +398,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "inter";
 }
 
 .mobile-account {
@@ -823,7 +823,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 64px;
-  margin-top: 208px;
+  margin-top: 200px;
 }
 .section-one .pretitle {
   width: 100%;
@@ -841,7 +841,7 @@ main {
   font-weight: 700;
   font-size: 24px;
   line-height: 32px;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.3px;
   color: #262626;
   text-transform: uppercase;
 }
@@ -889,8 +889,7 @@ main {
   width: 36px;
   height: auto;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   transition: all 0.4s ease;
   opacity: 0.8;
 }
@@ -908,6 +907,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 80px;
+  margin-top: 3px;
 }
 .section-one .league__name h3 {
   font-weight: 500;
@@ -923,7 +923,7 @@ main {
   display: flex;
   justify-content: center;
   gap: 70px;
-  margin-right: 300px;
+  margin-right: 320px;
 }
 .section-one .league__numbers-block {
   display: flex;
@@ -950,7 +950,6 @@ main {
   color: #262626;
 }
 .section-one .list {
-  width: -moz-fit-content;
   width: fit-content;
 }
 .section-one .list .years-list {
@@ -1478,7 +1477,7 @@ main {
   width: 100%;
   max-width: 1720px;
   gap: 64px;
-  margin-top: 64px;
+  margin-top: 68px;
 }
 .section-two__president {
   max-width: 70%;
@@ -1491,7 +1490,7 @@ main {
   font-family: "Oswald";
   font-size: 36px;
   line-height: 44px;
-  letter-spacing: 0%;
+  letter-spacing: 0.4px;
   text-transform: uppercase;
   color: #ED1C24;
 }
@@ -1504,20 +1503,20 @@ main {
   width: 345px;
   height: 100%;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .section-two__president .section-two__block-text {
   display: flex;
   flex-direction: column;
   gap: 32px;
+  margin-top: -8px;
 }
 .section-two__president .section-two__block-text h4 {
   font-family: "inter";
   font-weight: 700;
   font-size: 24px;
   line-height: 32px;
-  letter-spacing: 0%;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
   color: #262626;
 }
@@ -1528,6 +1527,7 @@ main {
   line-height: 28px;
   letter-spacing: 0%;
   color: #8C8C8C;
+  margin-top: 0;
 }
 .section-two .achievements-mission__wrapper {
   width: 100%;
@@ -1549,10 +1549,12 @@ main {
   letter-spacing: 0%;
   text-transform: uppercase;
   color: #ED1C24;
+  margin-top: -8px;
 }
 .section-two .achievements-mission__wrapper .achievements-block {
   display: flex;
   flex-direction: column;
+  margin-top: 8px;
 }
 .section-two .achievements-mission__wrapper .achievements-block p {
   font-family: "inter";
@@ -1581,10 +1583,14 @@ main {
   letter-spacing: 0%;
   text-transform: uppercase;
   color: #BF9932;
+  margin-left: 48px;
+  margin-top: -8px;
 }
 .section-two .achievements-mission__wrapper .mission-block {
   display: flex;
   flex-direction: column;
+  margin-top: 8px;
+  margin-left: 48px;
 }
 .section-two .achievements-mission__wrapper .mission-block p {
   font-family: "inter";
@@ -1640,7 +1646,6 @@ main {
   }
   .section-two .achievements-mission__wrapper .achievements-block,
   .section-two .achievements-mission__wrapper .mission-block {
-    width: -moz-fit-content;
     width: fit-content;
   }
   .section-two .achievements-mission__wrapper .achievements-block p,
@@ -1794,8 +1799,7 @@ main {
 }
 .coonect-img img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .coonect-text {
   display: flex;
@@ -1826,7 +1830,6 @@ main {
 }
 .coonect-text a {
   border-radius: 4px;
-  width: -moz-fit-content;
   width: fit-content;
   padding: 16px;
   color: #ED1C24;
@@ -1886,8 +1889,7 @@ main {
     line-height: 56px;
     margin: 0;
     word-break: break-word;
-    -webkit-hyphens: auto;
-            hyphens: auto;
+    hyphens: auto;
   }
   .coonect-text a {
     font-size: 18px;
@@ -2060,8 +2062,7 @@ main {
 }
 .section-low .fast-links a img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 96px;
   height: auto;
 }
@@ -2087,13 +2088,13 @@ main {
   font-family: "Oswald";
   font-size: 36px;
   line-height: 44px;
-  letter-spacing: 0%;
+  letter-spacing: 0.3px;
   text-transform: uppercase;
   color: #ED1C24;
 }
 .section-low__socmedia-ul {
   display: flex;
-  gap: 46px;
+  gap: 40px;
 }
 .section-low__socmedia-ul li {
   list-style: none;
@@ -2102,8 +2103,7 @@ main {
 }
 .section-low__socmedia-ul li a img {
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: auto;
   height: 56px;
 }
