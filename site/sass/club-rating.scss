@@ -1,0 +1,908 @@
+@import '../sass/Header1.scss';
+@import '../sass/footer.scss';
+
+$white: #E1E8F0;
+$red: #ED1C24;
+$black: #262626;
+$bgr-color: #F5F5F7;
+$inter: 'inter';
+$Oswald: 'Oswald';
+$gold: linear-gradient(180deg, #AD8433, #FFE5A0);
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 78px;
+}
+
+.rating-title {
+    width: 1720px;
+    position: relative;
+    margin-top: 36px;
+
+    h2 {
+        font-weight: 700;
+        font-size: 80px;
+        line-height: 96px;
+        letter-spacing: 1%;
+        text-transform: uppercase;
+        color: #F5F5F7;
+        z-index: 0;
+        top: 0;
+        position: absolute;
+        left: 0;
+        font-family: $Oswald;
+    }
+
+    h1 {
+        font-weight: 700;
+        position: absolute;
+        font-size: 56px;
+        line-height: 64px;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: $black;
+        z-index: 100;
+        top: 48px;
+        left: 0;
+        font-family: $Oswald;
+    }
+}
+
+
+@media (max-width: 1720px) {
+    .rating-title {
+        width: calc(100% - 40px);
+
+        h2,
+        h1 {
+            left: 60px;
+        }
+    }
+}
+
+@media (max-width: 1440px) {
+    .rating-title {
+        width: calc(100% - 40px);
+
+        h2,
+        h1 {
+            left: 60px;
+        }
+
+        h2 {
+            font-size: 72px;
+            line-height: 84px;
+        }
+
+        h1 {
+            font-size: 48px;
+            line-height: 56px;
+            top: 40px;
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+    .rating-title {
+        h2,
+        h1 {
+            left: 40px;
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .rating-title {
+        margin-top: 28px;
+
+        h2,
+        h1 {
+            left: 0px;
+        }
+
+        h2 {
+            font-size: 60px;
+            line-height: 68px;
+        }
+
+        h1 {
+            font-size: 40px;
+            line-height: 48px;
+            top: 32px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .rating-title {
+        width: calc(100% - 24px);
+        margin: 20px 12px 0;
+
+        h2 {
+            position: relative;
+            font-size: 48px;
+            line-height: 56px;
+            color: rgba(245, 245, 247, 0.7);
+        }
+
+        h1 {
+            position: relative;
+            font-size: 32px;
+            line-height: 40px;
+            top: -40px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .rating-title {
+        margin: 16px 12px 0;
+
+        h2 {
+            font-size: 44px;
+            line-height: 48px;
+        }
+
+        h1 {
+            font-size: 28px;
+            line-height: 36px;
+            top: -30px;
+        }
+    }
+}
+
+@media (max-width: 375px) {
+    .rating-title {
+        h2 {
+            line-height: 44px;
+        }
+
+        h1 {
+            line-height: 32px;
+            top: -44px;
+        }
+    }
+}
+
+// section one
+
+.section-one {
+    width: 100%;
+    max-width: 1720px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 152px;
+
+    h2 {
+        font-weight: 500;
+        font-size: 36px;
+        line-height: 44px;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: $red;
+        font-family: $Oswald;
+    }
+
+    .rating-table {
+        width: 100%;
+        min-width: 1200px;
+        border-collapse: collapse;
+        font-family: $inter;
+        color: $black;
+
+        thead {
+
+            th {
+                padding: 16px 20px;
+                text-align: center;
+                font-family: $inter;
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 28px;
+                letter-spacing: 0%;
+                text-align: center;
+                white-space: nowrap;
+                color: #8C8C8C;
+            }
+        }
+
+        tbody {
+            tr {
+                position: relative;
+                transition: all 0.2s ease;
+                cursor: pointer;
+
+                &:nth-child(odd) {
+                    background-color: #F5F5F7;
+                }
+
+                &:nth-child(even) {
+                    background-color: none;
+                }
+
+
+                &:hover {
+                    background: #dcdcdd;
+                }
+
+                td {
+                    padding: 16px 20px;
+                    font-family: $inter;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: center;
+                    color: $black;
+                    white-space: nowrap;
+                    vertical-align: middle;
+                    position: relative;
+                    text-align: center;
+                }
+            }
+        }
+
+        &__row-link {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+    }
+
+    .athlete {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        &__avatar {
+            width: 118px;
+            height: 118px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+            display: block;
+        }
+
+        &__info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 4px;
+            z-index: 2;
+        }
+
+        &__name {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.2;
+            line-height: 24px;
+            text-align: center;
+        }
+
+        &__id {
+            font-size: 16px;
+            line-height: 24px;
+            color: rgba(38, 38, 38, 0.6);
+            user-select: text;
+        }
+    }
+
+    .country {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+
+        &__flag {
+            width: 50px;
+            height: 34px;
+            object-fit: cover;
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        span {
+            font-size: 14px;
+        }
+    }
+
+}
+.load-more-btn {
+    padding: 8px 16px;
+    background-color: $black;
+    color: $white;
+    cursor: pointer;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 32px;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.38px;
+    transition: all 0.3s ease;
+    width: fit-content;
+    align-self: center;
+    border-radius: 8px;
+
+    img {
+        width: 24px;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
+
+    &:hover {
+        background-color: #313131;
+        transform: none;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    &:active {
+        background-color: #1c1c1c;
+        transform: translateY(0);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+        transition-duration: 0.1s;
+    }
+
+    &:focus-visible {
+        border: none;
+    }
+}
+
+@media (max-width: 1720px) {
+    .section-one {
+        width: calc(100% - 40px);
+        padding: 0 60px;
+    }
+}
+
+@media (max-width: 1440px) {
+    .section-one {
+        margin-top: 140px;
+        gap: 24px;
+
+        h2 {
+            font-size: 32px;
+            line-height: 40px;
+            text-align: left;
+        }
+
+        .rating-table {
+            min-width: 1100px;
+
+            thead th {
+                padding: 14px 18px;
+                font-size: 19px;
+                line-height: 26px;
+            }
+
+            tbody td {
+                padding: 14px 18px;
+                font-size: 16px;
+                line-height: 24px;
+            }
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+    .section-one {
+        padding: 0 40px;
+        .rating-table {
+            min-width: 1000px;
+
+            thead th {
+                padding: 14px 16px;
+                font-size: 18px;
+                line-height: 24px;
+            }
+
+            tbody td {
+                padding: 14px 16px;
+                font-size: 15px;
+                line-height: 22px;
+            }
+
+            .athlete__avatar {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    }
+}
+
+@media (max-width: 1054px) {
+    .section-one {
+        margin-top: 120px;
+        padding: 0 16px;
+        width: 100%;
+        gap: 20px;
+        overflow-x: auto;
+
+        h2 {
+            font-size: 28px;
+            line-height: 36px;
+            text-align: left;
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        .rating-table {
+            width: fit-content;
+            min-width: 900px;
+            margin: 0;
+
+            thead th {
+                padding: 12px 14px;
+                font-size: 17px;
+                line-height: 22px;
+            }
+
+            tbody td {
+                padding: 12px 14px;
+                font-size: 15px;
+                line-height: 20px;
+            }
+
+            .athlete__avatar {
+                width: 90px;
+                height: 90px;
+            }
+
+            .country__flag {
+                width: 45px;
+                height: 30px;
+            }
+        }
+
+        .load-more-btn {
+            font-size: 15px;
+            line-height: 18px;
+            padding: 10px 20px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .section-one {
+        margin-top: 16px;
+        padding: 0 16px;
+        width: 100%;
+        gap: 16px;
+
+        h2 {
+            font-size: 24px;
+            line-height: 32px;
+            text-align: left;
+        }
+
+        .rating-table {
+            width: fit-content;
+            min-width: 800px;
+            max-width: 100%;
+            font-size: 14px;
+            border-collapse: collapse;
+            margin: 0;
+
+            thead {
+                th {
+                    padding: 10px 12px;
+                    font-size: 15px;
+                    line-height: 20px;
+                    white-space: nowrap;
+                }
+
+                th:nth-child(1),
+                th:nth-child(2) {
+                    padding: 10px 8px;
+                }
+            }
+
+            tbody {
+                td {
+                    padding: 10px 12px;
+                    font-size: 14px;
+                    line-height: 18px;
+                    white-space: nowrap;
+                    border: none;
+                }
+
+                td:nth-child(1),
+                td:nth-child(2) {
+                    padding: 10px 8px;
+                }
+            }
+
+            .athlete__avatar {
+                width: 70px;
+                height: 70px;
+            }
+
+            .country__flag {
+                width: 40px;
+                height: 27px;
+            }
+        }
+
+        .load-more-btn {
+            font-size: 14px;
+            line-height: 16px;
+            padding: 10px 20px;
+            margin-top: 20px;
+        }
+    }
+}
+
+@media (max-width: 640px) {
+    .section-one {
+        .rating-table {
+            min-width: 700px;
+
+            thead th {
+                padding: 9px 10px;
+                font-size: 14px;
+                line-height: 18px;
+            }
+
+            tbody td {
+                padding: 9px 10px;
+                font-size: 13px;
+                line-height: 16px;
+            }
+
+            .athlete__avatar {
+                width: 60px;
+                height: 60px;
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .section-one {
+        margin-top: 0px;
+        gap: 12px;
+
+        h2 {
+            font-size: 20px;
+            line-height: 28px;
+            text-align: left;
+        }
+
+        .rating-table {
+            width: fit-content;
+            min-width: 500px;
+            font-size: 12px;
+
+            thead {
+                th {
+                    padding: 8px 10px;
+                    font-size: 13px;
+                    line-height: 16px;
+                }
+
+                th:nth-child(1),
+                th:nth-child(2) {
+                    padding: 8px 6px;
+                }
+
+                th:nth-child(3) {
+                    min-width: 120px;
+                }
+
+                th:nth-child(4),
+                th:nth-child(5),
+                th:nth-child(6),
+                th:nth-child(7),
+                th:nth-child(8) {
+                    min-width: 70px;
+                }
+            }
+
+            tbody {
+                td {
+                    padding: 8px 10px;
+                    font-size: 12px;
+                    line-height: 14px;
+                }
+
+                td:nth-child(1),
+                td:nth-child(2) {
+                    padding: 8px 6px;
+                }
+
+                td:nth-child(4),
+                td:nth-child(5),
+                td:nth-child(6),
+                td:nth-child(7),
+                td:nth-child(8) {
+                    min-width: 70px;
+                }
+
+                .rating-table__logo img {
+                    width: 30px;
+                    height: 30px;
+                }
+
+                .athlete__avatar {
+                    width: 50px;
+                    height: 50px;
+                }
+
+                .country__flag {
+                    width: 35px;
+                    height: 23px;
+                }
+            }
+        }
+
+        .load-more-btn {
+            font-size: 13px;
+            line-height: 15px;
+            padding: 8px 16px;
+            margin-top: 16px;
+        }
+    }
+}
+
+@media (max-width: 375px) {
+    .section-one {
+        margin-top: 0px;
+
+        h2 {
+            font-size: 18px;
+            line-height: 24px;
+        }
+
+        .rating-table {
+            min-width: 550px;
+
+            thead {
+                th {
+                    padding: 7px 8px;
+                    font-size: 12px;
+                    line-height: 14px;
+                }
+
+                th:nth-child(1),
+                th:nth-child(2) {
+                    padding: 7px 5px;
+                }
+
+                th:nth-child(3) {
+                    min-width: 100px;
+                }
+
+                th:nth-child(4),
+                th:nth-child(5),
+                th:nth-child(6),
+                th:nth-child(7),
+                th:nth-child(8) {
+                    min-width: 60px;
+                }
+            }
+
+            tbody {
+                td {
+                    padding: 7px 8px;
+                    font-size: 11px;
+                    line-height: 13px;
+                }
+
+                td:nth-child(1),
+                td:nth-child(2) {
+                    padding: 7px 5px;
+                }
+
+                td:nth-child(4),
+                td:nth-child(5),
+                td:nth-child(6),
+                td:nth-child(7),
+                td:nth-child(8) {
+                    min-width: 60px;
+                }
+
+                .rating-table__logo img {
+                    width: 25px;
+                    height: 25px;
+                }
+
+                .athlete__avatar {
+                    width: 45px;
+                    height: 45px;
+                }
+
+                .country__flag {
+                    width: 30px;
+                    height: 20px;
+                }
+            }
+        }
+
+        .load-more-btn {
+            font-size: 12px;
+            padding: 6px 14px;
+        }
+    }
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(../fonts/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+    font-family: Oswald;
+    src: url(../fonts/Oswald-Medium.ttf);
+}
+
+#myBtn.scroll-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 24px;
+    min-width: 50px;
+    height: auto;
+    // background: linear-gradient(135deg, #ED1C24 0%, #B3151B 100%);
+    background: $black;
+    background-size: 200% 200%;
+    color: white;
+    font-family: $inter;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 50%;
+    // box-shadow:
+    //     0 8px 32px rgba(237, 28, 36, 0.4),
+    //     0 2px 8px rgba(0, 0, 0, 0.1),
+    //     inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform: translateY(0);
+    opacity: 0;
+    visibility: hidden;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#myBtn.scroll-top-btn {
+    display: none;
+}
+
+#myBtn.scroll-top-btn.show {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+    animation: gradientShift 3s ease infinite, slideIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#myBtn.scroll-top-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow:
+        0 15px 40px rgba(237, 28, 36, 0.5),
+        0 5px 15px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    background: linear-gradient(135deg, #B3151B 0%, #ED1C24 100%);
+
+}
+
+#myBtn.scroll-top-btn:active {
+    transform: translateY(-2px) scale(0.98);
+    box-shadow:
+        0 5px 20px rgba(237, 28, 36, 0.4),
+        0 2px 5px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.1s ease;
+}
+
+#myBtn.scroll-top-btn:focus {
+    outline: none;
+    box-shadow:
+        0 0 0 3px rgba(237, 28, 36, 0.3),
+        0 8px 32px rgba(237, 28, 36, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.scroll-top-icon {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-icon {
+    transform: translateY(-2px);
+}
+
+.scroll-top-text {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-text {
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    #myBtn.scroll-top-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 14px;
+        min-width: 56px;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+    }
+
+    .scroll-top-text {
+        display: none;
+    }
+
+    .scroll-top-icon {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    #myBtn.scroll-top-btn {
+        background: linear-gradient(135deg, #ED1C24 0%, #8A1014 100%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow:
+            0 8px 32px rgba(237, 28, 36, 0.3),
+            0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    #myBtn.scroll-top-btn:hover {
+        background: linear-gradient(135deg, #8A1014 0%, #ED1C24 100%);
+        box-shadow:
+            0 15px 40px rgba(237, 28, 36, 0.4),
+            0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+}

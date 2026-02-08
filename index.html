@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="site/sass/main.css">
+    <link rel="shortсut icon" href="site/images/logo (1).png">
+    <link rel="stylesheet" href="site/sass/swiper-bundle.css">
+    <link rel="stylesheet" href="site/sass/Header1.css">
+    <title>Главная</title>
+</head>
+
+
+<body>
+
+    <header class="header">
+        <!-- Логотип слева -->
+        <div class="header__logo">
+            <a class="header__logo-link" href="index.html"></a>
+            <img src="site/images/logo (1).png" alt="Logo">
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header__content">
+            <!-- Верх: ЛК + языки + бургер -->
+            <div class="header__top">
+                <a href="site/pages/account-login.html" class="header__account">
+                    <img src="site/images/User.svg" alt="img">
+                    <span class="header__account-text">Личный кабинет</span>
+                    <span class="header__account-text mobile">Войти</span>
+                </a>
+
+                <div class="header__languages">
+                    <button class="language-btn active">RU</button>
+                    <button class="language-btn">EN</button>
+                    <button class="language-btn">中文</button>
+                </div>
+
+                <!-- Бургер кнопка -->
+                <div class="burger-menu" aria-label="Открыть меню">
+                    <div class="burger-menu__lines">
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Навигация для десктопа -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <!-- О нас -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="site/pages/about.html">О нас</a>
+
+                        <ul class="dropdown__menu">
+                            <li><a href="site/pages/cooperation.html">Сотрудничество</a></li>
+                            <li><a href="site/pages/sovet.html">Экспертный совет</a></li>
+                            <li><a href="site/pages/parent-sovet.html">Родительский совет</a></li>
+                            <li><a href="site/pages/judges.html">Судьи</a></li>
+                            <li><a href="site/pages/clubs2.html">Клубы лиги</a></li>
+                            <li><a href="site/pages/Rules.html">Документы</a></li>
+                            <li><a href="site/pages/levels.html">Спортивные уровни</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="nav__item"><a class="nav__link" href="site/pages/clubs.html">Клубы</a></li>
+
+                    <!-- Сборная -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="site/pages/team.html">Сборная</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="site/pages/team.html">Сборная 2025</a></li>
+                            <li><a href="site/pages/team.html">Сборные прошлых лет</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="site/pages/Ratings.html">Рейтинги</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="site/pages/Ratings.html">Рейтинг гимнасток</a></li>
+                            <li><a href="#">Рейтинг лиг</a></li>
+                            <li><a href="#">Рейтинг регионов</a></li>
+                            <li><a href="#">Рейтинг клубов 2025</a></li>
+                            <li><a href="site/pages/club-rating.html">Рейтинг клубов общ.</a></li>
+                            <li><a href="#">Рейтинг клубов по регионам</a></li>
+                            <li><a href="#">Рейтинг РОФ</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="site/pages/main-events_and_competition.html">События и
+                            соревнования</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="site/pages/events_and_competitions.html">Календарь мероприятий</a></li>
+                            <li><a href="site/pages/events_and_competition-open.html">Результаты соревнований</a></li>
+                            <li><a href="site/pages/events_and_competition-open.html">Положение и структура
+                                    соревнований</a></li>
+                            <li><a href="site/pages/events_and_competition-open.html">Организаторы соревнований</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="nav__item"><a class="nav__link" href="site/pages/Rules.html">Правила</a></li>
+
+                    <!-- Новости -->
+                    <li class="nav__item"><a class="nav__link" href="site/pages/News.html">Новости</a></li>
+
+                    <!-- Контакты -->
+                    <li class="nav__item"><a class="nav__link" href="site/pages/Contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (полноэкранное) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <div class="mobile-menu__header">
+                <!-- Навигация в мобильном меню -->
+                <ul class="mobile-nav__list">
+                    <!-- О нас -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="site/pages/about.html">
+                            О нас
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/cooperation.html">Сотрудничество</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/sovet.html">Экспертный совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/parent-sovet.html">Родительский совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/judges.html">Судьи</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/clubs2.html">Клубы лиги</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/Rules.html">Документы</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/levels.html">Спортивные уровни</a></li>
+                        </div>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="site/pages/clubs.html">Клубы</a>
+                    </li>
+
+                    <!-- Сборная -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="site/pages/team.html">
+                            Сборная
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/team.html">Сборная
+                                        2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/team.html">Сборные
+                                        прошлых лет</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="site/pages/Ratings.html">
+                            Рейтинги
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/Ratings.html">Рейтинг
+                                        гимнасток</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/club-rating.html">Рейтинг
+                                        лиг</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/club-rating.html">Рейтинг
+                                        регионов</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/club-rating.html">Рейтинг
+                                        клубов 2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/club-rating.html">Рейтинг
+                                        клубов общ.</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/club-rating.html">Рейтинг
+                                        клубов по регионам</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="#">Рейтинг
+                                        РОФ</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="site/pages/main-events_and_competition.html">
+                            События и соревнования
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/events_and_competitions.html">Календарь
+                                        мероприятий</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/events_and_competition-open.html">Результаты
+                                        соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/events_and_competition-open.html">Положение и
+                                        структура соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="site/pages/events_and_competition-open.html">Организаторы
+                                        соревнований</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="site/pages/Rules.html">Правила</a>
+                    </li>
+
+                    <!-- Новости -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="site/pages/News.html">Новости</a>
+                    </li>
+
+                    <!-- Контакты -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="site/pages/Contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Нижняя часть мобильного меню -->
+            <div class="mobile-menu__actions">
+                <a href="site/pages/account-login.html" class="mobile-account">
+                    <img src="site/images/Icon (1).png" alt="img">
+                    <span>Личный кабинет</span>
+                </a>
+
+                <div class="mobile-languages">
+                    <button class="mobile-language-btn active">RU</button>
+                    <button class="mobile-language-btn">EN</button>
+                    <button class="mobile-language-btn">中文</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- main -->
+
+    <main class="main">
+        <!-- section hero -->
+        <section class="hero">
+            <div class="hero__wrapper">
+                <div class="hero__wrapper-title">
+                    <h1>МЕЖДУНАРОДНАЯ <br>
+                        КЛУБНАЯ <br>
+                        ЛИГА</h1>
+                </div>
+
+                <div class="hero__wrapper-img">
+                    <img src="site/images/hero_image.png" alt="img">
+                </div>
+
+                <div class="hero__wrapper-block">
+                    <div class="hero__stat">
+                        <h2>86</h2>
+                        <p>КЛУБОВ</p>
+                    </div>
+
+                    <div class="hero__secondary-stat">
+                        <p>БОЛЕЕ</p>
+                        <h2>7000</h2>
+                        <p>СПОРТСМЕНОК</p>
+                    </div>
+
+                    <div class="hero__features-list">
+                        <ul>
+                            <li>
+                                <img src="site/images/Vector (6).png" alt="img">
+                                <p>СОРЕВНОВАНИЯ И НАГРАЖДЕНИЯ</p>
+                            </li>
+
+                            <li>
+                                <img src="site/images/Vector (7).png" alt="img">
+                                <p>РЕЙТИНГОВАЯ СИСТЕМА</p>
+                            </li>
+
+                            <li>
+                                <img src="site/images/Vector (8).png" alt="img">
+                                <p>МЕЖДУНАРОДНЫЙ УРОВЕНЬ</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="hero__button">
+                        <a class="hero-btn" href="site/pages/personal-account.html">
+                            СТАТЬ УЧАСТНИКОМ ПРОГРАММЫ
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- section mission -->
+
+        <section class="mission">
+            <div class="mission__wrapper">
+                <div class="mission__left">
+                    <div class="mission__president">
+                        <div class="mission__president-img">
+                            <img src="site/images/Mask group.png" alt="img">
+                        </div>
+                        <div class="mission__president-info">
+                            <h2>КАПРАНОВА ОЛЬГА СЕРГЕЕВНА</h2>
+
+                            <p>Президент клубной лиги, десятикратная чемпионка мира по художественной гимнастике,
+                                заслуженный мастер спорта России, Президент Ассоциации спортивных клубов по
+                                художественной гимнастике, руководитель спортивного клуба по художественной гимнастике
+                                “Школа Ольги Капрановой”</p>
+
+                            <div class="president-mission">
+                                <p>Миссия Международной клубной лиги по художественной гимнастике - объединить гимнасток
+                                    и тренеров клубов по всему миру, сделать художественную гимнастику доступной,
+                                    понятной и увлекательной для детей из всех уголков планеты. </p>
+
+                                <p>Мы стремимся создать дружелюбную и поддерживающую среду, где каждый ребенок может
+                                    развивать свои навыки, уверенность и любовь к спорту. </p>
+
+                                <p>Мы вдохновляем и мотивируем юных гимнасток достигать результаты и преодолевать себя,
+                                    наслаждаясь каждым шагом на этом пути.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mission__president mobile">
+                        <div class="mission__president-img mobile">
+                            <img src="site/images/Mask group.png" alt="img">
+                            <h2>КАПРАНОВА <br> ОЛЬГА СЕРГЕЕВНА</h2>
+                        </div>
+
+                        <div class="mission__president-info">
+                            <p>Президент клубной лиги, десятикратная чемпионка мира по художественной гимнастике,
+                                заслуженный мастер спорта России, Президент Ассоциации спортивных клубов по
+                                художественной гимнастике, руководитель спортивного клуба по художественной гимнастике
+                                “Школа Ольги Капрановой”</p>
+
+                            <div class="president-mission">
+                                <p>Миссия Международной клубной лиги по художественной гимнастике - объединить гимнасток
+                                    и тренеров клубов по всему миру, сделать художественную гимнастику доступной,
+                                    понятной и увлекательной для детей из всех уголков планеты. </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mission-partners">
+                        <h2>ПАРТНЕРЫ МЕЖДУНАРОДНОЙ КЛУБНОЙ ЛИГИ</h2>
+                        <div class="mission-partners_inner">
+                            <img src="site/images/Vector (34).png" width="51px" alt="img">
+                            <img src="site/images/Vector (35).png" width="51px" alt="img">
+                            <img src="site/images/Vector (36).png" width="51px" alt="img">
+                            <img src="site/images/Vector (37).png" width="51px" alt="img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mission__countries">
+                    <h3>КЛУБЫ ИЗ 18 СТРАН МИРА</h3>
+
+                    <div class="mission__countries-blocks">
+                        <img src="site/images/Австралия.png" alt="img">
+                        <img src="site/images/Азербайджан.png" alt="img">
+                        <img src="site/images/Армения.png" alt="img">
+                        <img src="site/images/Босния и герциговина.png" alt="img">
+                        <img src="site/images/Болгария.png" alt="img">
+                        <img src="site/images/Гонконг.png" alt="img">
+                        <img src="site/images/Египет.png" alt="img">
+                        <img src="site/images/Израиль.png" alt="img">
+                        <img src="site/images/Кипр.png" alt="img">
+                        <img src="site/images/Кувейт.png" alt="img">
+                        <img src="site/images/Ливан.png" alt="img">
+                        <img src="site/images/Люксембург.png" alt="img">
+                        <img src="site/images/Малайзия.png" alt="img">
+                        <img src="site/images/Россия.png" alt="img">
+                        <img src="site/images/Тайланд.png" alt="img">
+                        <img src="site/images/Узбекистан.png" alt="img">
+                        <img src="site/images/черногория.png" alt="img">
+                        <img src="site/images/Швейцария.png" alt="img">
+                    </div>
+
+                    <a class="country-btn" href="site/pages/clubs.html">
+                        <p>ВСЕ КЛУБЫ ЛИГИ</p> <img src="site/images/arrow (1).png" alt="img">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- section events -->
+
+        <section class="events">
+
+            <div class="events-title mobile">
+                МЕРОПРИЯТИЯ
+            </div>
+
+            <div class="events-mobile_inner">
+                <div class="events-mobile_inner-element">
+                    <div class="events-mobile_inner-element_img">
+                        <img src="site/images/preview.png" alt="img">
+                    </div>
+                    <div class="events-mobile_inner-element_text">
+                        <h6>Сборы</h6>
+                        <p>12 июля 2024 г. Сочи: <br>Тренировочные сборы</p>
+                    </div>
+                </div>
+
+                <div class="events-mobile_inner-element">
+                    <div class="events-mobile_inner-element_img">
+                        <img src="site/images/preview.png" alt="img">
+                    </div>
+                    <div class="events-mobile_inner-element_text">
+                        <h6>Праздники</h6>
+                        <p>26 октября 2024: Всероссийский <br> день гимнастики</p>
+                    </div>
+                </div>
+
+                <div class="events-mobile_inner-element">
+                    <div class="events-mobile_inner-element_img">
+                        <img src="site/images/preview (1).png" alt="img">
+                    </div>
+                    <div class="events-mobile_inner-element_text">
+                        <h6>Награждение</h6>
+                        <p>17.10.2025: Вручение спортивных <br>уровней юным гимнасткам
+                        </p>
+                    </div>
+                </div>
+
+                <a class="events-mobile_link" href="site/pages/main-events_and_competition.html">
+                    <img src="site/images/icons.png" alt="img">
+                    <p>ВСЕ МЕРОПРИЯТИЯ</p>
+                </a>
+            </div>
+
+
+            <h3 class="events-title">
+                ПРЕДСТОЯЩИЕ МЕРОПРИЯТИЯ
+            </h3>
+
+            <div class="swiper swiper1">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"
+                        style="background-image: url(site/images/15a62d38b4377431ff24bf67a84e291f24e9dab2.png) ;border-radius: 8px; ">
+                        <h4>
+                            СПОРТИВНЫЕ СБОРЫ
+                        </h4>
+                        <h5>Город - 01 - 20 месяц 2025</h5>
+                        <h2>РЫБА текст — ТЕКСТ-ЗАПОЛНИТЕЛЬ, ИСПОЛЬЗУЕМЫЙ </h2>
+                        <p>Рыба текст — это текст-заполнитель, используемый для демонстрации шрифта, <br
+                                class="space">предназначен
+                            исключительно для визуальной оценки композиции.</p>
+                    </div>
+                    <div class="swiper-slide"
+                        style="background-image: url(site/images/15a62d38b4377431ff24bf67a84e291f24e9dab2.png) ; ">
+                        <h4>
+                            СПОРТИВНЫЕ СБОРЫ
+                        </h4>
+                        <h5>Город - 01 - 20 месяц 2025</h5>
+                        <h2>Рыба текст — это текст-заполнитель, используемый</h2>
+                        <p>Рыба текст — это текст-заполнитель, используемый для демонстрации шрифта, <br
+                                class="space">предназначен
+                            исключительно для визуальной оценки композиции.</p>
+                    </div>
+                    <div class="swiper-slide"
+                        style="background-image: url(site/images/15a62d38b4377431ff24bf67a84e291f24e9dab2.png) ; ">
+                        <h4>
+                            СПОРТИВНЫЕ СБОРЫ
+                        </h4>
+                        <h5>Город - 01 - 20 месяц 2025</h5>
+                        <h2>Рыба текст — это текст-заполнитель, используемый</h2>
+                        <p>Рыба текст — это текст-заполнитель, используемый для демонстрации шрифта, <br
+                                class="space">предназначен
+                            исключительно для визуальной оценки композиции.</p>
+                    </div>
+                    <div class="swiper-slide"
+                        style="background-image: url(site/images/15a62d38b4377431ff24bf67a84e291f24e9dab2.png) ; ">
+                        <h4>
+                            СПОРТИВНЫЕ СБОРЫ
+                        </h4>
+                        <h5>Город - 01 - 20 месяц 2025</h5>
+                        <h2>Рыба текст — это текст-заполнитель, используемый</h2>
+                        <p>Рыба текст — это текст-заполнитель, используемый для демонстрации шрифта, предназначен
+                            исключительно для визуальной оценки композиции.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="events-footer">
+                <a class="events-btn" href="#">
+                    <img src="site/images/icons.png" alt="img">
+                    <p>ВСЕ МЕРОПРИЯТИЯ</p>
+                </a>
+
+                <div class="events-footer__control">
+                    <button class="arrow arrow-prev1"></button>
+                    <div class="swiper-pagination swiper-pagination1"></div>
+                    <button class="arrow arrow-next1"></button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- allrussian -->
+
+
+        <section class="allrussian">
+            <h3 class="allrussian-title">
+                ВСЕРОССИЙСКИЕ СОРЕВНОВАНИЯ
+            </h3>
+
+            <div class="swiper swiper2">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="allrussian-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="allrussian-bottom">
+                            <div class="allrussian-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="allrussian-bottom__block">
+                                <div class="allrussian-bottom__block__info">
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="allrussian-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="allrussian-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="allrussian-bottom">
+                            <div class="allrussian-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="allrussian-bottom__block">
+                                <div class="allrussian-bottom__block__info">
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="allrussian-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="allrussian-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="allrussian-bottom">
+                            <div class="allrussian-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="allrussian-bottom__block">
+                                <div class="allrussian-bottom__block__info">
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="allrussian-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="allrussian-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="allrussian-bottom">
+                            <div class="allrussian-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="allrussian-bottom__block">
+                                <div class="allrussian-bottom__block__info">
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="allrussian-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="allrussian-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="allrussian-bottom">
+                            <div class="allrussian-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="allrussian-bottom__block">
+                                <div class="allrussian-bottom__block__info">
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="allrussian-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="allrussian-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="allrussian-bottom">
+                            <div class="allrussian-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="allrussian-bottom__block">
+                                <div class="allrussian-bottom__block__info">
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="allrussian-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="allrussian-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="allrussian-bottom">
+                            <div class="allrussian-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="allrussian-bottom__block">
+                                <div class="allrussian-bottom__block__info">
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="allrussian-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="allrussian-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="swiper-pagination swiper-pagination2"></div> -->
+
+            </div>
+
+            <div class="allrussian-footer">
+                <a class="events-btn" href="site/pages/main-events_and_competition.html">
+                    <img src="site/images/icons.png" alt="img">
+                    <p>ВСЕ СОРЕВНОВАНИЯ</p>
+                </a>
+
+                <div class="allrussian-footer__control">
+                    <button class="arrow arrow-prev2"></button>
+                    <button class="arrow arrow-next2"></button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- section international -->
+
+        <section class="international">
+            <h3 class="international-title">
+                МЕЖДУНАРОДНЫЕ СОРЕВНОВАНИЯ
+            </h3>
+
+            <div class="swiper swiper3">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="international-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="international-bottom">
+                            <div class="international-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="international-bottom__block">
+                                <div class="international-bottom__block__info">
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="international-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="international-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="international-bottom">
+                            <div class="international-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="international-bottom__block">
+                                <div class="international-bottom__block__info">
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="international-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="international-top">
+                            <h3>Клубная лига</h3>
+                            <h2>ОТКРЫТАЯ <br> КЛУБНАЯ ЛИГА <br>«GOLD CUP»</h2>
+                        </div>
+
+                        <div class="international-bottom">
+                            <div class="international-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="international-bottom__block">
+                                <div class="international-bottom__block__info">
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="international-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="international-top">
+                            <h3>Клубная лига</h3>
+                            <h2>КЛУБНАЯ ЛИГА <br>
+                                САНКТ-ПЕТЕРБУРГА</h2>
+                        </div>
+
+                        <div class="international-bottom">
+                            <div class="international-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="international-bottom__block">
+                                <div class="international-bottom__block__info">
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="international-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="international-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="international-bottom">
+                            <div class="international-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="international-bottom__block">
+                                <div class="international-bottom__block__info">
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="international-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="international-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="international-bottom">
+                            <div class="international-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="international-bottom__block">
+                                <div class="international-bottom__block__info">
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="international-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="international-top">
+                            <h3>Клубная лига</h3>
+                            <h2>МФСОО <br>«ЮНЫЕ ТАЛАНТЫ»</h2>
+                        </div>
+
+                        <div class="international-bottom">
+                            <div class="international-bottom__title">
+                                <h4>ЗАГОЛОВОК</h4>
+                            </div>
+
+                            <div class="international-bottom__block">
+                                <div class="international-bottom__block__info">
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (10).png" alt="img">
+                                        <p>3-4 сентября</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (11).png" alt="img">
+                                        <p>Москва</p>
+                                    </div>
+
+                                    <div class="international-block__info-text">
+                                        <img src="site/images/Vector (12).png" alt="img">
+                                        <p>МФСОО «ЮНЫЕ ТАЛАНТЫ»</p>
+                                    </div>
+                                </div>
+
+                                <div class="international-bottom__block-logo">
+                                    <img src="site/images/Frame 427319181.png" alt="img">
+                                    <img src="site/images/Vector (9).png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="international-footer">
+                <a class="events-btn" href="site/pages/main-events_and_competition.html">
+                    <img src="site/images/icons.png" alt="img">
+                    <p>ВСЕ СОРЕВНОВАНИЯ</p>
+                </a>
+
+                <div class="international-footer__control">
+                    <button class="arrow arrow-prev3"></button>
+                    <button class="arrow arrow-next3"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- news -->
+
+        <section class="news">
+            <h3 class="news__title">
+                НОВОСТИ
+            </h3>
+
+            <div class="swiper swiper4">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/5646cc09178740c42981a6355292eff4d1144780.png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/Mask group (2).png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/5646cc09178740c42981a6355292eff4d1144780.png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/Mask group (3).png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/5646cc09178740c42981a6355292eff4d1144780.png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/5646cc09178740c42981a6355292eff4d1144780.png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/5646cc09178740c42981a6355292eff4d1144780.png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/5646cc09178740c42981a6355292eff4d1144780.png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img class="news__image" src="site/images/5646cc09178740c42981a6355292eff4d1144780.png" alt="img">
+
+                        <h4>ЗАГОЛОВОК НОВОСТИ</h4>
+
+                        <p class="news__text">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                            accusantium doloremque laudantium, totam rem aperiam eaque ipsa
+                            quae ab illo inventore veritatis et quasi.
+                        </p>
+
+                        <span class="news__date">01.08.2025</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="news__footer">
+                <a class="events-btn" href="site/pages/News.html">
+                    <img src="site/images/icons (1).png" alt="img">
+                    <p>ВСЕ НОВОСТИ</p>
+                </a>
+                <div class="news__footer-control">
+                    <button class="arrow arrow-prev4"></button>
+                    <button class="arrow arrow-next4"></button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- <button onclick="topFunction()" id="myBtn" class="scroll-top-btn" title="Наверх">
+            &#8593;
+        </button> -->
+    </main>
+
+    <footer class="footer">
+        <div class="footer__top">
+            <ul class="footer__nav">
+                <li><a href="site/pages/about.html" class="footer__link">О нас</a></li>
+                <li><a href="site/pages/Contacts.html" class="footer__link">Контакты</a></li>
+                <li><a href="site/pages/cooperation.html" class="footer__link">Партнеры</a></li>
+                <li><a href="site/pages/main-events_and_competition.html" class="footer__link">События и
+                        соревнования</a></li>
+                <li><a href="site/pages/team.html" class="footer__link">Сборная</a></li>
+                <li><a href="site/pages/News.html" class="footer__link">Новости</a></li>
+                <li><a href="site/pages/Contacts.html" class="footer__link">Контакты</a></li>
+            </ul>
+
+            <div class="footer__language">
+                <button class="language-btn active">RU</button>
+                <button class="language-btn">EN</button>
+                <button class="language-btn">中文</button>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="footer__legal">
+                <a href="#" class="footer__legal-link">
+                    <img src="site/images/qwert.svg" alt="pdf">
+                    Пользовательское соглашение
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="site/images/qwert.svg" alt="pdf">
+                    Политика конфиденциальности
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="site/images/qwert.svg" alt="pdf">
+                    Политика использования персональных данных
+                </a>
+            </div>
+
+            <div class="footer__socmedia">
+                <ul class="list-socmedia">
+                    <li>
+                        <a href="#"><img src="site/images/Vector (2).svg" alt="vector11"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="site/images/Vector (3).svg" alt="vector12"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="site/images/Vector (7).svg" alt="vector13"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="site/images/Vector (43).png" alt="vector15"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="site/images/Vector (6).svg" alt="vector14"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            <p>© 2025 Международная Лига клубов по художественной гимнастике. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="site/script/swiper-bundle.js"></script>
+    <script defer src="site/script/js.js"></script>
+</body>
+
+</html>

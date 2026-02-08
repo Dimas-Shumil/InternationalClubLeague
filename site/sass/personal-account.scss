@@ -1,0 +1,644 @@
+@import '../sass/Header1.scss';
+@import '../sass/footer.scss';
+
+$white: #E1E8F0;
+$red: #ED1C24;
+$black: #262626;
+$bgr-color: #F5F5F7;
+$inter: 'inter';
+$Oswald: 'Oswald';
+$gold: linear-gradient(180deg, #AD8433, #FFE5A0);
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 78px;
+}
+
+.rules-title {
+    max-width: 1720px;
+    width: 100%;
+    position: relative;
+    margin-top: 36px;
+
+    h2 {
+        font-weight: 700;
+        font-size: 80px;
+        line-height: 96px;
+        letter-spacing: 1%;
+        text-transform: uppercase;
+        color: #F5F5F7;
+        z-index: 0;
+        top: 0;
+        position: absolute;
+        left: 0;
+        font-family: $Oswald;
+    }
+
+    h1 {
+        font-weight: 700;
+        position: absolute;
+        font-size: 56px;
+        line-height: 64px;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: $black;
+        z-index: 100;
+        top: 48px;
+        left: 0;
+        font-family: $Oswald;
+    }
+}
+
+.rules-title {
+    @media (max-width: 1720px) {
+        width: 100%;
+        max-width: 1720px;
+
+        h1,
+        h2 {
+            left: 60px;
+        }
+    }
+
+    @media (max-width: 1440px) {
+
+        h1,
+        h2 {
+            left: 60px;
+        }
+    }
+
+    @media (max-width: 1200px) {
+        margin-top: 24px;
+
+        h1,
+        h2 {
+            left: 40px;
+        }
+
+        h2 {
+            font-size: 60px;
+            line-height: 72px;
+        }
+
+        h1 {
+            font-size: 42px;
+            line-height: 50px;
+            top: 36px;
+        }
+    }
+
+    @media (max-width: 1024px) {
+
+        h1,
+        h2 {
+            left: 16px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        margin-top: 16px;
+
+        h2 {
+            font-size: 40px;
+            line-height: 48px;
+        }
+
+        h1 {
+            font-size: 28px;
+            line-height: 32px;
+            top: 24px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        h2 {
+            font-size: 32px;
+            line-height: 40px;
+        }
+
+        h1 {
+            font-size: 24px;
+            line-height: 28px;
+            top: 20px;
+        }
+    }
+}
+
+.pers-acc {
+    width: 100%;
+    max-width: 1720px;
+    margin-top: 180px;
+    display: flex;
+    justify-content: center;
+
+    .auth {
+        width: 640px;
+        background: #fff;
+        padding: 32px 16px;
+        border-radius: 8px;
+
+        &__header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            h2 {
+                font-size: 24px;
+                font-weight: 700;
+                line-height: 32px;
+                letter-spacing: 0%;
+                font-family: $inter;
+            }
+
+            .auth__login {
+                font-size: 16px;
+                letter-spacing: 0.38px;
+                line-height: 20px;
+                font-weight: 0.38px;
+                color: #0080C7;
+                text-decoration: none;
+                font-family: $inter;
+            }
+        }
+
+        &__tabs {
+            display: flex;
+            gap: 10px;
+            margin: 32px 0;
+            padding: 0 16px;
+
+            .tab {
+                background: none;
+                border: none;
+                font-family: $inter;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 24px;
+                letter-spacing: 0%;
+                cursor: pointer;
+                color: #8C8C8C;
+                transition: all 0.3s ease;
+                padding: 8px 0;
+
+                &.active {
+                    color: $black;
+                    font-weight: 500;
+                    border-bottom: 3px solid #0080C7;
+                }
+            }
+        }
+    }
+
+    .form {
+        display: none;
+        flex-direction: column;
+        gap: 32px;
+        padding: 0 16px;
+
+        &.active {
+            display: flex;
+        }
+
+        &__section {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        &__label {
+            font-family: $inter;
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 24px;
+            letter-spacing: 0.38px;
+            color: #D0D0D0;
+        }
+
+        .checkbox__text {
+            font-family: $inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0%;
+        }
+
+        &__hint {
+            font-family: $inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: 0%;
+            color: $black;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="password"] {
+            padding: 8px 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            font-family: $inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: 0%;
+            background: #F5F5F7;
+
+            &:focus {
+                outline: none;
+                border-color: #D0D0D0;
+            }
+        }
+
+        label {
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .agreement {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-family: $inter;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 20px;
+            letter-spacing: 0.38px;
+            color: $black;
+
+            a {
+                text-decoration: none;
+                color: #0080C7;
+
+                &:hover {
+                    color: #0577B6;
+                }
+
+                &:focus,
+                &:active {
+                    color: #026FAC;
+                }
+            }
+
+        }
+
+        .agreement input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
+        .submit {
+            width: fit-content;
+            padding: 8px 16px;
+            background: $red;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 16px;
+            line-height: 20px;
+            letter-spacing: 0.38px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.45s ease;
+
+            // &:hover {
+            //     background: #ad1419;
+            //     box-shadow: 0 4px 12px rgba(173, 20, 25, 0.3);
+            //     transform: translateY(-2px);
+            // }
+
+            // &:active {
+            //     background: #8a1014;
+            //     transform: scale(0.98);
+            //     box-shadow: 0 2px 6px rgba(173, 20, 25, 0.4);
+            //     transition: all 0.1s ease;
+            // }
+
+            // &:focus {
+            //     outline: none;
+            //     border-color: rgba($white, 0.5);
+            //     box-shadow:
+            //         0 0 0 3px rgba($red, 0.3),
+            //         0 4px 12px rgba(173, 20, 25, 0.3);
+            // }
+
+            &:hover {
+                background-color: #C60B12;
+            }
+
+            &:focus {
+                background-color: #AB060C;
+            }
+
+            &:active {
+                background-color: #AB060C;
+            }
+        }
+
+        .field {
+            position: relative;
+
+            input {
+                width: 100%;
+                border-radius: 4px;
+                padding: 9px 28px 9px;
+                border: 1px solid #E1E8F0;
+                color: #8C8C8C;
+
+                &::placeholder {
+                    color: #8C8C8C;
+                    font-family: $inter;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                }
+            }
+
+            label {
+                margin-bottom: 8px;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 20px;
+                letter-spacing: 0.38px;
+                color: #262626;
+                font-family: sans-serif;
+                font-weight: 600;
+            }
+        }
+
+        .show-password {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-family: $inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: $black;
+        }
+
+        .show-password input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
+        .checkbox {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .checkbox input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+    }
+}
+
+.pers-acc {
+    @media (max-width: 768px) {
+        margin-top: 100px;
+        padding: 0 16px;
+    }
+
+    @media (max-width: 480px) {
+        margin-top: 80px;
+    }
+}
+
+.auth {
+    @media (max-width: 768px) {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    @media (max-width: 480px) {
+        padding: 24px 12px;
+    }
+}
+
+@media (max-width: 375px) {
+    .pers-acc {
+        margin-top: 60px;
+        padding: 0 12px;
+    }
+
+    .auth {
+        padding: 20px 10px;
+    }
+}
+
+@media (hover: none) and (pointer: coarse) {
+    .form {
+
+        .submit,
+        .tab {
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="password"] {
+            min-height: 44px;
+            font-size: 16px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .form {
+        gap: 24px;
+
+        &__section {
+            gap: 12px;
+        }
+    }
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(../fonts/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+    font-family: Oswald;
+    src: url(../fonts/Oswald-Medium.ttf);
+}
+
+#myBtn.scroll-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 24px;
+    min-width: 50px;
+    height: auto;
+    background: $black;
+    background-size: 200% 200%;
+    color: white;
+    font-family: $inter;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform: translateY(0);
+    opacity: 0;
+    visibility: hidden;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#myBtn.scroll-top-btn {
+    display: none;
+}
+
+#myBtn.scroll-top-btn.show {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+    animation: gradientShift 3s ease infinite, slideIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#myBtn.scroll-top-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow:
+        0 15px 40px rgba(237, 28, 36, 0.5),
+        0 5px 15px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    background: linear-gradient(135deg, #B3151B 0%, #ED1C24 100%);
+
+}
+
+#myBtn.scroll-top-btn:active {
+    transform: translateY(-2px) scale(0.98);
+    box-shadow:
+        0 5px 20px rgba(237, 28, 36, 0.4),
+        0 2px 5px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.1s ease;
+}
+
+#myBtn.scroll-top-btn:focus {
+    outline: none;
+    box-shadow:
+        0 0 0 3px rgba(237, 28, 36, 0.3),
+        0 8px 32px rgba(237, 28, 36, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.scroll-top-icon {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-icon {
+    transform: translateY(-2px);
+}
+
+.scroll-top-text {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-text {
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    #myBtn.scroll-top-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 14px;
+        min-width: 56px;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+    }
+
+    .scroll-top-text {
+        display: none;
+    }
+
+    .scroll-top-icon {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    #myBtn.scroll-top-btn {
+        background: linear-gradient(135deg, #ED1C24 0%, #8A1014 100%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow:
+            0 8px 32px rgba(237, 28, 36, 0.3),
+            0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    #myBtn.scroll-top-btn:hover {
+        background: linear-gradient(135deg, #8A1014 0%, #ED1C24 100%);
+        box-shadow:
+            0 15px 40px rgba(237, 28, 36, 0.4),
+            0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+}

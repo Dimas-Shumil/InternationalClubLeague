@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../sass/ebents_and_competition.css">
+    <link rel="shortсut icon" href="../images/logo (1).png">
+    <title>События и соревнования</title>
+</head>
+
+<body>
+    <header class="header">
+        <!-- Логотип слева -->
+        <div class="header__logo">
+            <a class="header__logo-link" href="../../index.html">
+                <img src="../images/logo (1).png" alt="Logo">
+            </a>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header__content">
+            <!-- Верх: ЛК + языки + бургер -->
+            <div class="header__top">
+                <a href="../pages/account-login.html" class="header__account">
+                    <img src="../images/User.svg" alt="img">
+                    <span class="header__account-text">Личный кабинет</span>
+                    <span class="header__account-text mobile">Войти</span>
+                </a>
+
+                <div class="header__languages">
+                    <button class="language-btn active">RU</button>
+                    <button class="language-btn">EN</button>
+                    <button class="language-btn">中文</button>
+                </div>
+
+                <!-- Бургер кнопка -->
+                <div class="burger-menu" aria-label="Открыть меню">
+                    <div class="burger-menu__lines">
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Навигация для десктопа -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <!-- О нас -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/about.html">О нас</a>
+
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/cooperation.html">Сотрудничество</a></li>
+                            <li><a href="../pages/sovet.html">Экспертный совет</a></li>
+                            <li><a href="../pages/parent-sovet.html">Родительский совет</a></li>
+                            <li><a href="../pages/judges.html">Судьи</a></li>
+                            <li><a href="../pages/clubs2.html">Клубы лиги</a></li>
+                            <li><a href="../pages/Rules.html">Документы</a></li>
+                            <li><a href="../pages/levels.html">Спортивные уровни</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/clubs.html">Клубы</a></li>
+
+                    <!-- Сборная -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/team.html">Сборная</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/team.html">Сборная 2025</a></li>
+                            <li><a href="../pages/team.html">Сборные прошлых лет</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/Ratings.html">Рейтинги</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/Ratings.html">Рейтинг гимнасток</a></li>
+                            <li><a href="../pages/Ratings.html">Рейтинг лиг</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг регионов</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов 2025</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов общ.</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов по регионам</a></li>
+                            <li><a href="#">Рейтинг РОФ</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/main-events_and_competition.html">События и
+                            соревнования</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/events_and_competitions.html">Календарь мероприятий</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Результаты соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Положение и структура
+                                    соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Организаторы соревнований</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Rules.html">Правила</a></li>
+
+                    <!-- Новости -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/News.html">Новости</a></li>
+
+                    <!-- Контакты -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (полноэкранное) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <div class="mobile-menu__header">
+                <!-- Навигация в мобильном меню -->
+                <ul class="mobile-nav__list">
+                    <!-- О нас -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/about.html">
+                            О нас
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/cooperation.html">Сотрудничество</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/sovet.html">Экспертный совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/parent-sovet.html">Родительский совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/judges.html">Судьи</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/clubs2.html">Клубы лиги</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Rules.html">Документы</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/levels.html">Спортивные уровни</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/clubs.html">Клубы</a>
+                    </li>
+
+                    <!-- Сборная -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/team.html">
+                            Сборная
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборная
+                                        2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборные
+                                        прошлых лет</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/Ratings.html">
+                            Рейтинги
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Ratings.html">Рейтинг
+                                        гимнасток</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        лиг</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        регионов</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов 2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов общ.</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов по регионам</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="#">Рейтинг
+                                        РОФ</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/main-events_and_competition.html">
+                            События и соревнования
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competitions.html">Календарь
+                                        мероприятий</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Результаты
+                                        соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Положение и
+                                        структура соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Организаторы
+                                        соревнований</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Rules.html">Правила</a>
+                    </li>
+
+                    <!-- Новости -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/News.html">Новости</a>
+                    </li>
+
+                    <!-- Контакты -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Нижняя часть мобильного меню -->
+            <div class="mobile-menu__actions">
+                <a href="../pages/account-login.html" class="mobile-account">
+                    <img src="../images/Icon (1).png" alt="img">
+                    <span>Личный кабинет</span>
+                </a>
+
+                <div class="mobile-languages">
+                    <button class="mobile-language-btn active">RU</button>
+                    <button class="mobile-language-btn">EN</button>
+                    <button class="mobile-language-btn">中文</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+
+        <div class="events_and_competitions-title">
+            <h2>СОБЫТИЯ</h2>
+            <h1>СОБЫТИЯ И СОРЕВНОВАНИЯ</h1>
+        </div>
+
+        <section class="section-gemeral">
+            <div class="section-gemeral__inner">
+                <div class="section-gemeral__calendar">
+                    <a href="../pages/events_and_competitions.html" class="section-gemeral__calendar-link"></a>
+                    <img src="../images/Frame 427319114 (7).png" alt="img">
+                    <h4>
+                        КАЛЕНДАРЬ <br>
+                        МЕРОПРИЯТИЙ
+                    </h4>
+                </div>
+
+                <div class="section-gemeral__timer">
+                    <div class="timer-container">
+                        <div class="timer-date">10 ДЕКАБРЯ 2026 Г.</div>
+
+                        <div class="timer">
+                            <div class="timer-block">
+                                <div class="timer-value" id="days">00</div>
+                                <div class="timer-label">ДНЯ</div>
+                            </div>
+
+                            <div class="timer-separator">:</div>
+
+                            <div class="timer-block">
+                                <div class="timer-value" id="hours">00</div>
+                                <div class="timer-label">Часов</div>
+                            </div>
+
+                            <div class="timer-separator">:</div>
+
+                            <div class="timer-block">
+                                <div class="timer-value" id="minutes">00</div>
+                                <div class="timer-label">МИН</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-gemeral__adv">
+                    <a href="../pages/events_and_competition-open.html" class="section-gemeral__adv-link">
+                        <img src="../images/image 75.png" alt="img">
+                        <img src="../images/image 77.png" alt="img">
+                    </a>
+                </div>
+            </div>
+
+            <div class="section-gemeral__file">
+                <a href="../images/Россия.png" download="">
+                    <img src="../images/icons color L 40.png" alt="img">
+                    <p>Презентация программы</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="program">
+            <h3>
+                Образовательная программа для спортивных судей, тренеров и специалистов
+            </h3>
+        </section>
+
+        <section class="section-one">
+            <h4>Курсы повышения квалификации:</h4>
+            <p>
+                «Формирование готовности тренеров-преподавателей к оценке соревновательной деятельности <br>
+                в художественной гимнастике Международной Клубной Лиги» (16 часов)
+            </p>
+            <h4>Выдаваемый документ:</h4>
+            <p>
+                Удостоверение о повышении квалификации
+            </p>
+            <h4>Сроки проведения:</h4>
+            <p>
+                <span class="section-one_span">
+                    10 - 11 декабря 2025 года.
+                </span>
+            </p>
+            <h4>Организаторы:</h4>
+            <p>
+                «Ассоциация Спортивных Клубов по художественной гимнастике»
+            </p>
+            <p>
+                ФГБОУ ВО «Российский государственный социальный Университет» (РГСУ)
+            </p>
+            <h4>Место проведения:</h4>
+            <div class="section-one_address">
+                <img src="../images/graypin.png" alt="img">
+                <address>Москва, <br>
+                    УЛИЦА, Москва, ул. Вильгельма Пика, дом 4, стр.1</address>
+            </div>
+
+        </section>
+
+        <section class="section-two">
+            <h4>Лекторы программы:</h4>
+            <p>
+                <b> И.А. Винер</b> — доктор педагогических наук, профессор, профессор кафедры тренерского мастерства
+                ФГБОУ ВО
+                «Российский государственный социальный университет» (РГСУ)
+            </p>
+            <p>
+                <b> Р.Н. Терехина</b> — доктор педагогических наук, профессор, заведующая кафедрой тренерского
+                мастерства ФГБОУ
+                ВО «Российский государственный социальный университет» (РГСУ), Почетный судья FIG
+            </p>
+            <p>
+                <b> О.А. Двейрина</b> — доктор педагогических наук, доцент, профессор кафедры тренерского мастерства
+                ФГБОУ ВО
+                «Российский государственный социальный университет» (РГСУ)
+            </p>
+            <p>
+                <b> А.В. Свирина</b> — судья Международной категории, спортивный судья Всероссийской категории.
+            </p>
+            <p>
+                <b> А.А. Татарева</b> — Олимпийская чемпионка (2016), серебряный призёр Олимпиады в Токио, многократная
+                чемпионка мира и Европы. Заслуженный мастер спорта России, инициатор и ведущий проектной группы по
+                разработке дисциплины «Художественная гимнастика спорта ЛИН для гимнасток с синдромом Дауна».
+            </p>
+            <p>
+                <b>Л.А. Фадеева</b> — Член Правления ООО «Всероссийская федерация спорта лиц с интеллектуальными
+                нарушениями»,
+                Исполнительный директор Регионального отделения ООО «Всероссийская федерация спорта лиц с
+                интеллектуальными нарушениями» в городе Москве.
+            </p>
+            <p>
+                <b> О.А. Царева</b> — Спортивный судья Всероссийской категории
+            </p>
+            <p>
+                <b> Ю.А. Кострова </b>— Спортивный судья Всероссийской категории
+            </p>
+
+        </section>
+
+        <section class="section-three">
+            <h4>Программа:</h4>
+            <h5><span> ДЕНЬ 1</span> <span class="section-three_text"> — 10 декабря 2025 года</span></h5>
+            <p>Регистрация участников</p>
+            <p>Лекции и семинары:</p>
+            <ul>
+                <li>Образовательная программа Терехина Р.Н., Двейрина О.А. </li>
+                <li>Судейский курс по индивидуальной программе и групповым упражнениям (Свирина А.В.) </li>
+                <li>Судейский курс по правилам двоек и троек (Свирина А.В.) </li>
+            </ul>
+
+            <h5><span>ДЕНЬ 2</span> <span class="section-three_text">— 11 декабря 2025 года</span></h5>
+            <p><b>Лекции</b></p>
+            <ul>
+                <li>Винер И.А. лекция.</li>
+                <li>Татарева А.А. лекция по адаптивной художественной гимнастике на тему: «Проект правил проведения
+                    соревновательной деятельности по дисциплине «художественная гимнастика спорта ЛИН, методические
+                    рекомендации по подготовке гимнасток с синдромом Дауна». </li>
+                <li>Фадеева Л.А. лекция на тему: «Спорт ЛИН, развитие и перспективы, группы годности и классификация
+                    спортсменов».</li>
+            </ul>
+            <p><b>Экзамены</b></p>
+            <ul>
+                <li>Сдача практического экзамена по судейству (Свирина А.В.).</li>
+                <li>Сдача практического экзамена по судейству двоек и троек (Царева О.А., Кострова Ю.А.).</li>
+            </ul>
+            <p>Сдача экзамена будет проводиться только в очном формате.</p>
+            <p><b>Выдача справок и удостоверений.</b> </p>
+
+        </section>
+
+        <section class="section-four">
+            <div class="section-four__format">
+                <h4>Формат программы:</h4>
+
+                <ul>
+                    <li>Онлайн прослушивание.</li>
+                    <li>Офлайн лекция и семинар с экзаменами.</li>
+                </ul>
+
+                <p>Сдача экзамена будет проводиться только в очном формате.</p>
+            </div>
+
+            <div class="section-four__paticiping">
+                <h4>Условия участия:</h4>
+
+                <p>Образовательная программа проводится на платной основе.</p>
+
+                <p>
+                    <b>Заявки на участие подаются до 5 декабря 2025 года</b> по образцу в положении по адресу
+                    электронной
+                    почты: ascrgrf@mail.ru (с пометкой в теме письма «ОП- 2025»)
+                </p>
+            </div>
+        </section>
+
+        <!-- <button onclick="topFunction()" id="myBtn" class="scroll-top-btn" title="Наверх">
+            &#8593;
+        </button> -->
+
+
+
+    </main>
+
+    <!-- футер -->
+
+    <footer class="footer">
+        <div class="footer__top">
+            <ul class="footer__nav">
+                <li><a href="../pages/about.html" class="footer__link">О нас</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+                <li><a href="../pages/cooperation.html" class="footer__link">Партнеры</a></li>
+                <li><a href="../pages/main-events_and_competition.html" class="footer__link">События и соревнования</a>
+                </li>
+                <li><a href="../pages/team.html" class="footer__link">Сборная</a></li>
+                <li><a href="../pages/News.html" class="footer__link">Новости</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+            </ul>
+
+            <div class="footer__language">
+                <button class="language-btn active">RU</button>
+                <button class="language-btn">EN</button>
+                <button class="language-btn">中文</button>
+            </div>
+        </div>
+
+       <div class="footer__bottom">
+            <div class="footer__legal">
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Пользовательское соглашение
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика конфиденциальности
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика использования персональных данных
+                </a>
+            </div>
+
+            <div class="footer__socmedia">
+                <ul class="list-socmedia">
+                    <li>
+                        <a href="#"><img src="../images/Vector (2).svg" alt="vector11"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (3).svg" alt="vector12"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (7).svg" alt="vector13"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (43).png" alt="vector15" ></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (6).svg" alt="vector14"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            <p>© 2025 Международная Лига клубов по художественной гимнастике. Все права защищены.</p>
+        </div>
+    </footer>
+    <script defer src="../script/events_and_competition.js"></script>
+</body>
+
+</html>

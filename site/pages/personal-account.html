@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../sass/personal-account.css">
+    <link rel="shortсut icon" href="../images/logo (1).png">
+    <title>Личный кабинет</title>
+</head>
+
+<body>
+     <header class="header">
+        <!-- Логотип слева -->
+        <div class="header__logo">
+            <a class="header__logo-link" href="../../index.html">
+                <img src="../images/logo (1).png" alt="Logo">
+            </a>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header__content">
+            <!-- Верх: ЛК + языки + бургер -->
+            <div class="header__top">
+                <a href="../pages/account-login.html" class="header__account">
+                    <img src="../images/User.svg" alt="img">
+                    <span class="header__account-text">Личный кабинет</span>
+                    <span class="header__account-text mobile">Войти</span>
+                </a>
+
+                <div class="header__languages">
+                    <button class="language-btn active">RU</button>
+                    <button class="language-btn">EN</button>
+                    <button class="language-btn">中文</button>
+                </div>
+
+                <!-- Бургер кнопка -->
+                <div class="burger-menu" aria-label="Открыть меню">
+                    <div class="burger-menu__lines">
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Навигация для десктопа -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <!-- О нас -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/about.html">О нас</a>
+
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/cooperation.html">Сотрудничество</a></li>
+                            <li><a href="../pages/sovet.html">Экспертный совет</a></li>
+                            <li><a href="../pages/parent-sovet.html">Родительский совет</a></li>
+                            <li><a href="../pages/judges.html">Судьи</a></li>
+                            <li><a href="../pages/clubs2.html">Клубы лиги</a></li>
+                            <li><a href="../pages/Rules.html">Документы</a></li>
+                            <li><a href="../pages/levels.html">Спортивные уровни</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/clubs.html">Клубы</a></li>
+
+                    <!-- Сборная -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/team.html">Сборная</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/team.html">Сборная 2025</a></li>
+                            <li><a href="../pages/team.html">Сборные прошлых лет</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/Ratings.html">Рейтинги</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/Ratings.html">Рейтинг гимнасток</a></li>
+                            <li><a href="../pages/Ratings.html">Рейтинг лиг</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг регионов</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов 2025</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов общ.</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов по регионам</a></li>
+                            <li><a href="#">Рейтинг РОФ</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/main-events_and_competition.html">События и
+                            соревнования</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/events_and_competitions.html">Календарь мероприятий</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Результаты соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Положение и структура
+                                    соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Организаторы соревнований</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Rules.html">Правила</a></li>
+
+                    <!-- Новости -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/News.html">Новости</a></li>
+
+                    <!-- Контакты -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (полноэкранное) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <div class="mobile-menu__header">
+                <!-- Навигация в мобильном меню -->
+                <ul class="mobile-nav__list">
+                    <!-- О нас -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/about.html">
+                            О нас
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/cooperation.html">Сотрудничество</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/sovet.html">Экспертный совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/parent-sovet.html">Родительский совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/judges.html">Судьи</a></li>
+                                <li  class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/clubs2.html">Клубы лиги</a></li>
+                                <li  class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/Rules.html">Документы</a></li>
+                                <li  class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/levels.html">Спортивные уровни</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/clubs.html">Клубы</a>
+                    </li>
+
+                    <!-- Сборная -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/team.html">
+                            Сборная
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/team.html">Сборная
+                                        2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/team.html">Сборные
+                                        прошлых лет</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/Ratings.html">
+                            Рейтинги
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/Ratings.html">Рейтинг
+                                        гимнасток</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/club-rating.html">Рейтинг
+                                        лиг</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/club-rating.html">Рейтинг
+                                        регионов</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/club-rating.html">Рейтинг
+                                        клубов 2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/club-rating.html">Рейтинг
+                                        клубов общ.</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/club-rating.html">Рейтинг
+                                        клубов по регионам</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="#">Рейтинг
+                                        РОФ</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="..pages/main-events_and_competition.html">
+                            События и соревнования
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/events_and_competitions.html">Календарь
+                                        мероприятий</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/events_and_competition-open.html">Результаты
+                                        соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/events_and_competition-open.html">Положение и
+                                        структура соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="../pages/events_and_competition-open.html">Организаторы
+                                        соревнований</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Rules.html">Правила</a>
+                    </li>
+
+                    <!-- Новости -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/News.html">Новости</a>
+                    </li>
+
+                    <!-- Контакты -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Нижняя часть мобильного меню -->
+            <div class="mobile-menu__actions">
+                <a href="../pages/account-login.html" class="mobile-account">
+                    <img src="../images/Icon (1).png" alt="img">
+                    <span>Личный кабинет</span>
+                </a>
+
+                <div class="mobile-languages">
+                    <button class="mobile-language-btn active">RU</button>
+                    <button class="mobile-language-btn">EN</button>
+                    <button class="mobile-language-btn">中文</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="rules-title">
+            <h2>ЛИЧНЫЙ КАБИНЕТ</h2>
+            <h1>ЛИЧНЫЙ КАБИНЕТ</h1>
+        </div>
+
+        <!-- input block -->
+
+        <section class="pers-acc">
+
+            <div class="auth">
+
+                <div class="auth__header">
+                    <h2>ЗАРЕГИСТРИРОВАТЬСЯ</h2>
+                    <a href="../pages/account-login.html" class="auth__login">Войти</a>
+                </div>
+
+                <div class="auth__tabs">
+                    <button class="tab active" data-tab="individual">Индивидуально</button>
+                    <button class="tab" data-tab="club">Клуб</button>
+                </div>
+
+                <!-- ИНДИВИДУАЛЬНО -->
+                <form class="form active" id="individual">
+
+                    <!-- Статус -->
+                    <div class="form__section">
+                        <p class="form__label">Статус:</p>
+
+                        <label class="checkbox">
+                            <input type="checkbox" name="status[]" value="gymnast">
+                            <span class="checkbox__text">Гимнастка</span>
+                        </label>
+
+                        <label class="checkbox">
+                            <input type="checkbox" name="status[]" value="trainer">
+                            <span class="checkbox__text">Тренер</span>
+                        </label>
+
+                        <label class="checkbox">
+                            <input type="checkbox" name="status[]" value="owner">
+                            <span class="checkbox__text">Руководитель клуба</span>
+                        </label>
+                    </div>
+
+                    <!-- Личные данные -->
+                    <div class="form__section">
+                        <p class="form__label">Личные данные:</p>
+
+                        <div class="field">
+                            <label>Фамилия</label>
+                            <input type="text" name="last_name" required placeholder="Фамилия">
+                        </div>
+
+                        <div class="field">
+                            <label>Имя</label>
+                            <input type="text" name="first_name" required placeholder="Имя">
+                        </div>
+
+                        <div class="field">
+                            <label>Отчество</label>
+                            <input type="text" name="middle_name" placeholder="Отчество (при наличии)">
+                        </div>
+
+                        <div class="field">
+                            <label>Дата рождения</label>
+                            <input type="text" name="birth_date" placeholder="XX.XX.XXXX">
+                        </div>
+                    </div>
+
+                    <!-- Контактные данные -->
+                    <div class="form__section">
+                        <p class="form__label">Контактные данные</p>
+                        <p class="form__hint">
+                            На указанные номер мобильного телефона и адрес электронной почты
+                            будут отправлены коды подтверждения регистрации
+                        </p>
+
+                        <div class="field">
+                            <label>Email</label>
+                            <input type="email" name="email" required placeholder="ann@mail.ru">
+                        </div>
+
+                        <div class="field">
+                            <label>Телефон</label>
+                            <input type="tel" name="phone" required placeholder="+70000000000">
+                        </div>
+                    </div>
+
+                    <!-- Клуб -->
+                    <div class="form__section">
+                        <p class="form__label">Клуб</p>
+
+                        <div class="field">
+                            <label>Страна</label>
+                            <input type="text" name="country" required placeholder="Страна">
+                        </div>
+
+                        <div class="field">
+                            <label>Город</label>
+                            <input type="text" name="city"required placeholder="Город">
+                        </div>
+
+                        <div class="field">
+                            <label>Название клуба</label>
+                            <input type="text" name="club_name" required placeholder="Название клуба">
+                        </div>
+                    </div>
+
+                    <!-- Пароль -->
+                    <div class="form__section">
+                        <div class="field">
+                            <label>Создать пароль</label>
+                            <input type="password" name="password" required placeholder="Пароль должен быть не менее 6 символов длиной">
+                        </div>
+
+                        <label class="show-password">
+                            <input type="checkbox">
+                            Показать пароль
+                        </label>
+                    </div>
+
+                    <!-- Согласие -->
+                    <label class="agreement">
+                        <input type="checkbox" name="agreement" required>
+                        <p>Я принимаю <a href="#">условия пользовательского соглашения</a>,
+                        ознакомлена с <a href="#">политикой конфиденциальности</a> и даю
+                        <a href="#">согласие на обработку персональных данных</a></p>
+                    </label>
+
+                    <button type="submit" class="submit">
+                        Зарегистрироваться
+                    </button>
+
+                </form>
+
+                <!-- КЛУБ -->
+                <form class="form" id="club">
+
+                    <!-- Контактные данные -->
+                    <div class="form__section">
+                        <p class="form__label">Контактные данные</p>
+                        <p class="form__hint">
+                            На указанные номер мобильного телефона и адрес электронной почты
+                            будут отправлены коды подтверждения регистрации
+                        </p>
+
+                        <div class="field">
+                            <label>Email</label>
+                            <input type="email" name="email" required placeholder="ann@mail.ru">
+                        </div>
+
+                        <div class="field">
+                            <label>Телефон</label>
+                            <input type="tel" name="phone" required placeholder="+70000000000">
+                        </div>
+                    </div>
+
+                    <!-- Клуб -->
+
+                    <div class="form__section">
+                        <p class="form__label">Клуб</p>
+
+                        <div class="field">
+                            <label>Название клуба</label>
+                            <input type="text" name="club_name" required placeholder="Название клуба">
+                        </div>
+
+                        <div class="field">
+                            <label>Страна</label>
+                            <input type="text" name="country" required placeholder="Страна">
+                        </div>
+
+                        <div class="field">
+                            <label>Город</label>
+                            <input type="text" name="city" required placeholder="Город">
+                        </div>
+                    </div>
+
+                    <!-- Руководитель клуба -->
+                    <div class="form__section">
+                        <p class="form__label">Руководитель клуба</p>
+
+                        <div class="field">
+                            <label>Фамилия</label>
+                            <input type="text" name="owner_last_name" required placeholder="Фамилия">
+                        </div>
+
+                        <div class="field">
+                            <label>Имя</label>
+                            <input type="text" name="owner_first_name" required placeholder="Имя">
+                        </div>
+
+                        <div class="field">
+                            <label>Отчество</label>
+                            <input type="text" name="owner_middle_name" placeholder="Отчество (при наличии)">
+                        </div>
+                    </div>
+
+                    <!-- Пароль -->
+                    <div class="form__section">
+                        <p class="form__label">Создать пароль</p>
+
+                       <div class="field">
+                            <label>Создать пароль</label>
+                            <input type="password" name="password" required placeholder="Пароль должен быть не менее 6 символов длиной">
+                        </div>
+
+                        <label class="show-password">
+                            <input type="checkbox">
+                            Показать пароль
+                        </label>
+                    </div>
+
+                    <!-- Согласие -->
+                    <label class="agreement">
+                        <input type="checkbox" name="agreement" required>
+                        Я принимаю условия пользовательского соглашения,
+                        ознакомлена с политикой конфиденциальности и даю
+                        согласие на обработку персональных данных
+                    </label>
+
+                    <button type="submit" class="submit">
+                        Зарегистрировать клуб
+                    </button>
+                </form>
+            </div>
+        </section>
+        <script async src="../script/personal-acc.js"></script>
+    </main>
+
+    <!-- <button onclick="topFunction()" id="myBtn" class="scroll-top-btn" title="Наверх">
+        &#8593;
+    </button> -->
+
+    <!-- футер -->
+
+    <footer class="footer">
+        <div class="footer__top">
+            <ul class="footer__nav">
+               <li><a href="../pages/about.html" class="footer__link">О нас</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+                <li><a href="../pages/cooperation.html" class="footer__link">Партнеры</a></li>
+                <li><a href="../pages/main-events_and_competition.html" class="footer__link">События и соревнования</a></li>
+                <li><a href="../pages/team.html" class="footer__link">Сборная</a></li>
+                <li><a href="../pages/News.html" class="footer__link">Новости</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+            </ul>
+
+            <div class="footer__language">
+                <button class="language-btn active">RU</button>
+                <button class="language-btn">EN</button>
+                <button class="language-btn">中文</button>
+            </div>
+        </div>
+
+      <div class="footer__bottom">
+            <div class="footer__legal">
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Пользовательское соглашение
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика конфиденциальности
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика использования персональных данных
+                </a>
+            </div>
+
+            <div class="footer__socmedia">
+                <ul class="list-socmedia">
+                    <li>
+                        <a href="#"><img src="../images/Vector (2).svg" alt="vector11"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (3).svg" alt="vector12"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (7).svg" alt="vector13"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (43).png" alt="vector15" ></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (6).svg" alt="vector14"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            <p>© 2025 Международная Лига клубов по художественной гимнастике. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script defer src="../script/js.js"></script>
+</body>
+
+</html>

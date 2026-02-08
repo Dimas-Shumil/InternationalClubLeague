@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../sass/clubs.css">
+    <link rel="shortсut icon" href="../images/logo (1).png">
+    <title>Клубы</title>
+</head>
+
+<body>
+    <header class="header">
+        <!-- Логотип слева -->
+        <div class="header__logo">
+            <a class="header__logo-link" href="../../index.html">
+                <img src="../images/logo (1).png" alt="Logo">
+            </a>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header__content">
+            <!-- Верх: ЛК + языки + бургер -->
+            <div class="header__top">
+                <a href="../pages/account-login.html" class="header__account">
+                    <img src="../images/User.svg" alt="icon1">
+                    <span class="header__account-text">Личный кабинет</span>
+                    <span class="header__account-text mobile">Войти</span>
+                </a>
+
+                <div class="header__languages">
+                    <button class="language-btn active">RU</button>
+                    <button class="language-btn">EN</button>
+                    <button class="language-btn">中文</button>
+                </div>
+
+                <div class="burger-menu" aria-label="Открыть меню">
+                    <div class="burger-menu__lines">
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Навигация для десктопа -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <!-- О нас -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/about.html">О нас</a>
+
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/cooperation.html">Сотрудничество</a></li>
+                            <li><a href="../pages/sovet.html">Экспертный совет</a></li>
+                            <li><a href="../pages/parent-sovet.html">Родительский совет</a></li>
+                            <li><a href="../pages/judges.html">Судьи</a></li>
+                            <li><a href="../pages/clubs2.html">Клубы лиги</a></li>
+                            <li><a href="../pages/Rules.html">Документы</a></li>
+                            <li><a href="../pages/levels.html">Спортивные уровни</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/clubs.html">Клубы</a></li>
+
+                    <!-- Сборная -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/team.html">Сборная</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/team.html">Сборная 2025</a></li>
+                            <li><a href="../pages/team.html">Сборные прошлых лет</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/Ratings.html">Рейтинги</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/Ratings.html">Рейтинг гимнасток</a></li>
+                            <li><a href="../pages/Ratings.html">Рейтинг лиг</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг регионов</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов 2025</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов общ.</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов по регионам</a></li>
+                            <li><a href="#">Рейтинг РОФ</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/main-events_and_competition.html">События и
+                            соревнования</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/events_and_competitions.html">Календарь мероприятий</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Результаты соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Положение и структура
+                                    соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Организаторы соревнований</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Rules.html">Правила</a></li>
+
+                    <!-- Новости -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/News.html">Новости</a></li>
+
+                    <!-- Контакты -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (полноэкранное) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <div class="mobile-menu__header">
+                <!-- Навигация в мобильном меню -->
+                <ul class="mobile-nav__list">
+                    <!-- О нас -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/about.html">
+                            О нас
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/cooperation.html">Сотрудничество</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/sovet.html">Экспертный совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/parent-sovet.html">Родительский совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/judges.html">Судьи</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/clubs2.html">Клубы лиги</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Rules.html">Документы</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/levels.html">Спортивные уровни</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/clubs.html">Клубы</a>
+                    </li>
+
+                    <!-- Сборная -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/team.html">
+                            Сборная
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборная
+                                        2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборные
+                                        прошлых лет</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/Ratings.html">
+                            Рейтинги
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Ratings.html">Рейтинг
+                                        гимнасток</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        лиг</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        регионов</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов 2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов общ.</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов по регионам</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="#">Рейтинг
+                                        РОФ</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="..pages/main-events_and_competition.html">
+                            События и соревнования
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competitions.html">Календарь
+                                        мероприятий</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Результаты
+                                        соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Положение и
+                                        структура соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Организаторы
+                                        соревнований</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Rules.html">Правила</a>
+                    </li>
+
+                    <!-- Новости -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/News.html">Новости</a>
+                    </li>
+
+                    <!-- Контакты -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Нижняя часть мобильного меню -->
+            <div class="mobile-menu__actions">
+                <a href="../pages/account-login.html" class="mobile-account">
+                    <img src="../images/Icon (1).png" alt="icon1">
+                    <span>Личный кабинет</span>
+                </a>
+
+                <div class="mobile-languages">
+                    <button class="mobile-language-btn active">RU</button>
+                    <button class="mobile-language-btn">EN</button>
+                    <button class="mobile-language-btn">中文</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <main class="main-clubs1">
+
+        <div class="clubs-title">
+            <h2>КЛУБЫ</h2>
+            <h1>КЛУБЫ</h1>
+        </div>
+        <div class="aboutClubs1">
+            <p class="aboutClubs1-text">
+                География клубной лиги охватывает: <br>
+                89 субъектов Российской Федерации и 207 иностранных государств.
+            </p>
+            <p class="aboutClubs1-text2">
+                Найдите представителей страны/региона:
+            </p>
+        </div>
+
+
+        <!-- section club list -->
+        <section class="clubs-list1">
+
+            <div class="clubs-list1_left">
+
+                <div class="clubs-list1_left-russia">
+                    <img src="../images/Россия (8).png" alt="logo">
+                    <h2 class="clubs-list1_left-russia_name">
+                        Россия
+                    </h2>
+                </div>
+
+                <div class="clubs-list1_left-alfavit">
+                    <p class="clubs-list1_left-alfavit_text">
+                        А Б В Г Д Е Ж З И К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Э Ю Я
+                    </p>
+                </div>
+
+                <div class="clubs-list1_left-search">
+                    <input type="text" class="search-input"
+                        placeholder="Введите код или название региона для быстрого поиска">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+
+                <div class="clubs-list1_left-spisok">
+                    <h3 class="clubs-list1_left-spisok-h3">А</h3>
+                    <p class="clubs-list1_left-spisok-p">Республика Адыгея</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Алтай</p>
+                    <p class="clubs-list1_left-spisok-p">Алтайский край</p>
+                    <p class="clubs-list1_left-spisok-p">Амурская область</p>
+                    <p class="clubs-list1_left-spisok-p">Архангельская область</p>
+                    <p class="clubs-list1_left-spisok-p">Астраханская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Б</h3>
+                    <p class="clubs-list1_left-spisok-p">Республика Башкортостан</p>
+                    <p class="clubs-list1_left-spisok-p">Белгородская область</p>
+                    <p class="clubs-list1_left-spisok-p">Брянская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Бурятия</p>
+                    <h3 class="clubs-list1_left-spisok-h3">В</h3>
+                    <p class="clubs-list1_left-spisok-p">Владимирская область</p>
+                    <p class="clubs-list1_left-spisok-p">Волгоградская область</p>
+                    <p class="clubs-list1_left-spisok-p">Вологодская область</p>
+                    <p class="clubs-list1_left-spisok-p">Воронежская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Д</h3>
+                    <p class="clubs-list1_left-spisok-p">Республика Дагестан</p>
+                    <p class="clubs-list1_left-spisok-p">Донецкая Народная Республика</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Е</h3>
+                    <p class="clubs-list1_left-spisok-p">Еврейская автономная область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">З</h3>
+                    <p class="clubs-list1_left-spisok-p">Забайкальский край</p>
+                    <p class="clubs-list1_left-spisok-p">Запорожская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">И</h3>
+                    <p class="clubs-list1_left-spisok-p">Ивановская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Ингушетия</p>
+                    <p class="clubs-list1_left-spisok-p">Иркутская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">К</h3>
+                    <p class="clubs-list1_left-spisok-p">Кабардино-Балкарская Республика</p>
+                    <p class="clubs-list1_left-spisok-p">Калининградская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Калмыкия</p>
+                    <p class="clubs-list1_left-spisok-p">Калужская область</p>
+                    <p class="clubs-list1_left-spisok-p">Камчатский край</p>
+                    <p class="clubs-list1_left-spisok-p">Карачаево-Черкесская Республика</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Карелия</p>
+                    <p class="clubs-list1_left-spisok-p">Кемеровская область – Кузбасс</p>
+                    <p class="clubs-list1_left-spisok-p">Кировская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Коми</p>
+                    <p class="clubs-list1_left-spisok-p">Костромская область</p>
+                    <p class="clubs-list1_left-spisok-p">Краснодарский край</p>
+                    <p class="clubs-list1_left-spisok-p">Красноярский край</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Крым</p>
+                    <p class="clubs-list1_left-spisok-p">Курганская область</p>
+                    <p class="clubs-list1_left-spisok-p">Курская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Л</h3>
+                    <p class="clubs-list1_left-spisok-p">Ленинградская область</p>
+                    <p class="clubs-list1_left-spisok-p">Липецкая область</p>
+                    <p class="clubs-list1_left-spisok-p">Луганская Народная Республика</p>
+                    <h3 class="clubs-list1_left-spisok-h3">М</h3>
+                    <p class="clubs-list1_left-spisok-p">Магаданская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Марий Эл</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Мордовия</p>
+                    <p class="clubs-list1_left-spisok-p">Москва</p>
+                    <p class="clubs-list1_left-spisok-p">Московская область</p>
+                    <p class="clubs-list1_left-spisok-p">Мурманская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Н</h3>
+                    <p class="clubs-list1_left-spisok-p">Ненецкий автономный округ</p>
+                    <p class="clubs-list1_left-spisok-p">Нижегородская область</p>
+                    <p class="clubs-list1_left-spisok-p">Новгородская область</p>
+                    <p class="clubs-list1_left-spisok-p">Новосибирская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">О</h3>
+                    <p class="clubs-list1_left-spisok-p">Омская область</p>
+                    <p class="clubs-list1_left-spisok-p">Оренбургская область</p>
+                    <p class="clubs-list1_left-spisok-p">Орловская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">П</h3>
+                    <p class="clubs-list1_left-spisok-p">Пензенская область</p>
+                    <p class="clubs-list1_left-spisok-p">Пермский край</p>
+                    <p class="clubs-list1_left-spisok-p">Приморский край</p>
+                    <p class="clubs-list1_left-spisok-p">Псковская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Р</h3>
+                    <p class="clubs-list1_left-spisok-p">Ростовская область</p>
+                    <p class="clubs-list1_left-spisok-p">Рязанская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">С</h3>
+                    <p class="clubs-list1_left-spisok-p">Самарская область</p>
+                    <p class="clubs-list1_left-spisok-p">Санкт-Петербург</p>
+                    <p class="clubs-list1_left-spisok-p">Саратовская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Саха (Якутия)</p>
+                    <p class="clubs-list1_left-spisok-p">Сахалинская область</p>
+                    <p class="clubs-list1_left-spisok-p">Свердловская область</p>
+                    <p class="clubs-list1_left-spisok-p">Севастополь</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Северная Осетия — Алания</p>
+                    <p class="clubs-list1_left-spisok-p">Смоленская область</p>
+                    <p class="clubs-list1_left-spisok-p">Ставропольский край</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Т</h3>
+                    <p class="clubs-list1_left-spisok-p">Тамбовская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Татарстан</p>
+                    <p class="clubs-list1_left-spisok-p">Тверская область</p>
+                    <p class="clubs-list1_left-spisok-p">Томская область</p>
+                    <p class="clubs-list1_left-spisok-p">Тульская область</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Тыва</p>
+                    <p class="clubs-list1_left-spisok-p">Тюменская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">У</h3>
+                    <p class="clubs-list1_left-spisok-p">Удмуртская Республика</p>
+                    <p class="clubs-list1_left-spisok-p">Ульяновская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Х</h3>
+                    <p class="clubs-list1_left-spisok-p">Хабаровский край</p>
+                    <p class="clubs-list1_left-spisok-p">Республика Хакасия</p>
+                    <p class="clubs-list1_left-spisok-p">Ханты-Мансийский автономный округ — Югра</p>
+                    <p class="clubs-list1_left-spisok-p">Херсонская область</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Ч</h3>
+                    <p class="clubs-list1_left-spisok-p">Челябинская область</p>
+                    <p class="clubs-list1_left-spisok-p">Чеченская Республика</p>
+                    <p class="clubs-list1_left-spisok-p">Чувашская Республика — Чувашия</p>
+                    <p class="clubs-list1_left-spisok-p">Чукотский автономный округ</p>
+                    <h3 class="clubs-list1_left-spisok-h3">Я</h3>
+                    <p class="clubs-list1_left-spisok-p">Ямало-Ненецкий автономный округ</p>
+                    <p class="clubs-list1_left-spisok-p">Ярославская область</p>
+                </div>
+            </div>
+
+            <div class="clubs-list1_right">
+                <div class="clubs-list1_left">
+
+                    <div class="clubs-list1_left-russia">
+                        <img src="../images/Vector (14).svg" alt="logo">
+                        <h2 class="clubs-list1_left-russia_name">
+                            МИР
+                        </h2>
+                    </div>
+
+                    <div class="clubs-list1_left-alfavit">
+                        <p class="clubs-list1_left-alfavit_text">
+                            А Б В Г Д Е Ж З И К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Э Ю Я
+                        </p>
+                    </div>
+
+                    <div class="clubs-list1_left-search">
+                        <input type="text" class="search-input"
+                            placeholder="Введите код или название региона для быстрого поиска">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+
+                    <h3 class="clubs-list1_left-spisok-h3">А</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Абхазия <br>
+                        Австралия <br>
+                        Австрия <br>
+                        Азербайджан <br>
+                        Албания <br>
+                        Алжир <br>
+                        Ангола <br>
+                        Андорра <br>
+                        Антигуа и Барбуда <br>
+                        Антильские острова <br>
+                        Аргентина <br>
+                        Армения <br>
+                        Афганистан <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Б</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Багамские острова <br>
+                        Бангладеш <br>
+                        Барбадос <br>
+                        Бахрейн <br>
+                        Белиз <br>
+                        Бельгия <br>
+                        Бенин <br>
+                        Бермудские острова <br>
+                        Болгария <br>
+                        Боливия <br>
+                        Босния и Герцеговина <br>
+                        Ботсвана <br>
+                        Бразилия <br>
+                        Бруней <br>
+                        Буркина-Фасо <br>
+                        Бурунди <br>
+                        Бутан <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">В</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Вануату <br>
+                        Ватикан <br>
+                        Великобритания <br>
+                        Венгрия <br>
+                        Венесуэла <br>
+                        Виргинские острова <br>
+                        Вьетнам <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Г</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Габон <br>
+                        Гаити <br>
+                        Гайана <br>
+                        Гамбия <br>
+                        Гана <br>
+                        Гваделупа <br>
+                        Гватемала <br>
+                        Гвиана <br>
+                        Гвинея <br>
+                        Гвинея-Бисау <br>
+                        Германия <br>
+                        Гибралтар <br>
+                        Гондурас <br>
+                        Государство Палестина <br>
+                        Гренада <br>
+                        Гренландия <br>
+                        Греция <br>
+                        Грузия <br>
+                        Гуам <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Д</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Дания <br>
+                        Демократическая Республика Конго <br>
+                        Джибути <br>
+                        Доминика <br>
+                        Доминиканская Республика <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Е</h3>
+                    <p class="clubs-list1_left-spisok-p">Египет</p>
+                    <h3 class="clubs-list1_left-spisok-h3">З</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Замбия <br>
+                        Западная Сахара <br>
+                        Зимбабве <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">И</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Израиль <br>
+                        Индия <br>
+                        Индонезия <br>
+                        Иордания <br>
+                        Ирак <br>
+                        Иран <br>
+                        Ирландия <br>
+                        Исландия <br>
+                        Испания <br>
+                        Италия <br>
+                        Й <br>
+                        Йемен <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">К</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Кабо-Верде <br>
+                        Казахстан <br>
+                        Камбоджа <br>
+                        Камерун <br>
+                        Канада <br>
+                        Катар <br>
+                        Кения <br>
+                        Кипр <br>
+                        Киргизия <br>
+                        Кирибати <br>
+                        Китай <br>
+                        Колумбия <br>
+                        Коморские острова <br>
+                        Конго <br>
+                        Корейская Народно-Демократическая Республика <br>
+                        Коста-Рика <br>
+                        Кот-д'Ивуар <br>
+                        Куба <br>
+                        Кувейт <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Л</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Лаос <br>
+                        Латвия <br>
+                        Лесото <br>
+                        Либерия <br>
+                        Ливан <br>
+                        Ливия <br>
+                        Литва <br>
+                        Лихтенштейн <br>
+                        Люксембург <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">М</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Маврикий <br>
+                        Мавритания <br>
+                        Мадагаскар <br>
+                        Малави <br>
+                        Малайзия <br>
+                        Мали <br>
+                        Мальдивы <br>
+                        Мальта <br>
+                        Марокко <br>
+                        Мартиника <br>
+                        Маршалловы Острова <br>
+                        Мексика <br>
+                        Микронезия <br>
+                        Мозамбик <br>
+                        Молдова <br>
+                        Монако <br>
+                        Монголия <br>
+                        Мьянма <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Н</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Намибия <br>
+                        Науру <br>
+                        Непал <br>
+                        Нигер <br>
+                        Нигерия <br>
+                        Нидерланды <br>
+                        Никарагуа <br>
+                        Новая Зеландия <br>
+                        Норвегия <br>
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">О</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Объединённые Арабские Эмираты <br>
+                        Оман
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">П</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Пакистан <br>
+                        Палау <br>
+                        Панама <br>
+                        Папуа-Новая Гвинея <br>
+                        Парагвай <br>
+                        Перу <br>
+                        Польша <br>
+                        Португалия <br>
+                        Пуэрто-Рико
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Р</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Республика Беларусь <br>
+                        Республика Корея <br>
+                        Реюньон <br>
+                        Россия <br>
+                        Руанда <br>
+                        Румыния
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">С</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Сальвадор <br>
+                        Самоа <br>
+                        Сан-Марино <br>
+                        Сан-Томе и Принсипи <br>
+                        Саудовская Аравия <br>
+                        Северная Македония <br>
+                        Сейшельские острова <br>
+                        Сенегал <br>
+                        Сент-Винсент и Гренадины <br>
+                        Сент-Китс и Невис <br>
+                        Сент-Люсия <br>
+                        Сербия <br>
+                        Сингапур <br>
+                        Сирия <br>
+                        Словакия <br>
+                        Словения <br>
+                        Соединённые Штаты Америки <br>
+                        Соломоновы острова <br>
+                        Сомали <br>
+                        Судан <br>
+                        Суринам <br>
+                        Сьерра-Леоне <br>
+                        Сянган (Гонконг)
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Т</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Таджикистан <br>
+                        Таиланд <br>
+                        Тайвань <br>
+                        Танзания <br>
+                        Тимор-Лешти <br>
+                        Того <br>
+                        Тонга <br>
+                        Тринидад и Тобаго <br>
+                        Тувалу <br>
+                        Тунис <br>
+                        Туркменистан <br>
+                        Турция
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">У</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Уганда <br>
+                        Узбекистан <br>
+                        Украина <br>
+                        Уругвай
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Ф</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Фиджи <br>
+                        Филиппины <br>
+                        Финляндия <br>
+                        Фолклендские острова <br>
+                        Франция
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Х</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Хорватия
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Ц</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Цкетральноафриканская Республика
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Ч</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Чад <br>
+                        Черногория <br>
+                        Чехия <br>
+                        Чили
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Ш</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Швейцария <br>
+                        Швеция <br>
+                        Шри-Ланка
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Э</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Эквадор <br>
+                        Экваториальная Гвинея <br>
+                        Эритрея <br>
+                        Эсватини <br>
+                        Эстония <br>
+                        Эфиопия
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Ю</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Южная Осетия <br>
+                        Южно-Африканская Республика <br>
+                        Южный Судан
+                    </p>
+                    <h3 class="clubs-list1_left-spisok-h3">Я</h3>
+                    <p class="clubs-list1_left-spisok-p">
+                        Ямайка <br>
+                        Япония
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- <button onclick="topFunction()" id="myBtn" class="scroll-top-btn" title="Наверх">
+            &#8593;
+        </button> -->
+    </main>
+
+    <!-- футер -->
+
+    <footer class="footer">
+        <div class="footer__top">
+            <ul class="footer__nav">
+                <li><a href="../pages/about.html" class="footer__link">О нас</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+                <li><a href="../pages/cooperation.html" class="footer__link">Партнеры</a></li>
+                <li><a href="../pages/main-events_and_competition.html" class="footer__link">События и соревнования</a>
+                </li>
+                <li><a href="../pages/team.html" class="footer__link">Сборная</a></li>
+                <li><a href="../pages/News.html" class="footer__link">Новости</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+            </ul>
+
+            <div class="footer__language">
+                <button class="language-btn active">RU</button>
+                <button class="language-btn">EN</button>
+                <button class="language-btn">中文</button>
+            </div>
+        </div>
+
+       <div class="footer__bottom">
+            <div class="footer__legal">
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Пользовательское соглашение
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика конфиденциальности
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика использования персональных данных
+                </a>
+            </div>
+
+            <div class="footer__socmedia">
+                <ul class="list-socmedia">
+                    <li>
+                        <a href="#"><img src="../images/Vector (2).svg" alt="vector11"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (3).svg" alt="vector12"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (7).svg" alt="vector13"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (43).png" alt="vector15" ></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (6).svg" alt="vector14"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            <p>© 2025 Международная Лига клубов по художественной гимнастике. Все права защищены.</p>
+        </div>
+    </footer>
+    <script defer src="../script/js.js"></script>
+</body>
+
+</html>

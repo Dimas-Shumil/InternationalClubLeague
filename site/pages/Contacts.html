@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../sass/contacts.css">
+    <link rel="shortсut icon" href="../images/logo (1).png">
+    <title>Контакты</title>
+</head>
+
+<body>
+    <header class="header">
+        <!-- Логотип слева -->
+        <div class="header__logo">
+            <a class="header__logo-link" href="../../index.html">
+                <img src="../images/logo (1).png" alt="Logo">
+            </a>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header__content">
+            <!-- Верх: ЛК + языки + бургер -->
+            <div class="header__top">
+                <a href="../pages/account-login.html" class="header__account">
+                    <img src="../images/User.svg" alt="img">
+                    <span class="header__account-text">Личный кабинет</span>
+                    <span class="header__account-text mobile">Войти</span>
+                </a>
+
+                <div class="header__languages">
+                    <button class="language-btn active">RU</button>
+                    <button class="language-btn">EN</button>
+                    <button class="language-btn">中文</button>
+                </div>
+
+                <!-- Бургер кнопка -->
+                <div class="burger-menu" aria-label="Открыть меню">
+                    <div class="burger-menu__lines">
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Навигация для десктопа -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <!-- О нас -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/about.html">О нас</a>
+
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/cooperation.html">Сотрудничество</a></li>
+                            <li><a href="../pages/sovet.html">Экспертный совет</a></li>
+                            <li><a href="../pages/parent-sovet.html">Родительский совет</a></li>
+                            <li><a href="../pages/judges.html">Судьи</a></li>
+                            <li><a href="../pages/clubs2.html">Клубы лиги</a></li>
+                            <li><a href="../pages/Rules.html">Документы</a></li>
+                            <li><a href="../pages/levels.html">Спортивные уровни</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/clubs.html">Клубы</a></li>
+
+                    <!-- Сборная -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/team.html">Сборная</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/team.html">Сборная 2025</a></li>
+                            <li><a href="../pages/team.html">Сборные прошлых лет</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/Ratings.html">Рейтинги</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/Ratings.html">Рейтинг гимнасток</a></li>
+                            <li><a href="../pages/Ratings.html">Рейтинг лиг</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг регионов</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов 2025</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов общ.</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов по регионам</a></li>
+                            <li><a href="#">Рейтинг РОФ</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/main-events_and_competition.html">События и
+                            соревнования</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/events_and_competitions.html">Календарь мероприятий</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Результаты соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Положение и структура
+                                    соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Организаторы соревнований</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Rules.html">Правила</a></li>
+
+                    <!-- Новости -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/News.html">Новости</a></li>
+
+                    <!-- Контакты -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (полноэкранное) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <div class="mobile-menu__header">
+                <!-- Навигация в мобильном меню -->
+                <ul class="mobile-nav__list">
+                    <!-- О нас -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/about.html">
+                            О нас
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/cooperation.html">Сотрудничество</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/sovet.html">Экспертный совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/parent-sovet.html">Родительский совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/judges.html">Судьи</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/clubs2.html">Клубы лиги</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Rules.html">Документы</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/levels.html">Спортивные уровни</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/clubs.html">Клубы</a>
+                    </li>
+
+                    <!-- Сборная -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/team.html">
+                            Сборная
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборная
+                                        2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборные
+                                        прошлых лет</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/Ratings.html">
+                            Рейтинги
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Ratings.html">Рейтинг
+                                        гимнасток</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        лиг</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        регионов</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов 2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов общ.</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов по регионам</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="#">Рейтинг
+                                        РОФ</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/main-events_and_competition.html">
+                            События и соревнования
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competitions.html">Календарь
+                                        мероприятий</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Результаты
+                                        соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Положение и
+                                        структура соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Организаторы
+                                        соревнований</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Rules.html">Правила</a>
+                    </li>
+
+                    <!-- Новости -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/News.html">Новости</a>
+                    </li>
+
+                    <!-- Контакты -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Нижняя часть мобильного меню -->
+            <div class="mobile-menu__actions">
+                <a href="../pages/account-login.html" class="mobile-account">
+                    <img src="../images/Icon (1).png" alt="img">
+                    <span>Личный кабинет</span>
+                </a>
+
+                <div class="mobile-languages">
+                    <button class="mobile-language-btn active">RU</button>
+                    <button class="mobile-language-btn">EN</button>
+                    <button class="mobile-language-btn">中文</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="contacts-title">
+            <h2>КОНТАКТЫ</h2>
+            <h1>КОНТАКТЫ</h1>
+        </div>
+
+        <section class="section-one">
+            <div class="section-one__block">
+                <img src="../images/Pin 24px.png" alt="img">
+                <h4>Адрес</h4>
+                <p class="uraddr">Юридический адрес:</p>
+                <address>119270, г. Москва, <br>Лужнецкая набережная, д. 8, комната 437</address>
+            </div>
+
+            <div class="section-one__block">
+                <img src="../images/Frame 427319393.png" alt="img">
+                <h4 class="telefon-h4">Контакты</h4>
+                <p class="telefona">
+                    <b>Телефон:</b>
+                    <a href="tel:+7 (977) 607-23-00"> +7 (977) 607-23-00</a>
+                </p>
+                <p class="telefon">
+                    <b>Email:</b>
+                    <a href="mailto:info@rgclubsleague.com">
+                        info@rgclubsleague.com</a>
+                </p>
+            </div>
+
+            <div class="section-one__block">
+                <img src="../images/Vector (38).png" width="33px" alt="img">
+                <h4 class="telefon-h4">РЕКВИЗИТЫ</h4>
+                <p><b>ИНН</b> 7704278929 <b>КПП</b> 770401001</p>
+                <p><b>ОГРН</b> 1117799021988</p>
+                <p><b>Р/с</b> 40703810738000009447</p>
+                <p><b>ПАО СБЕРБАНК</b> г. Москва</p>
+                <p><b>БИК</b> 044525225</p>
+                <p><b>К/с</b> 30101810400000000225</p>
+            </div>
+
+            <div class="section-one__block">
+                <img src="../images/_Слой_1 (1).png" alt="img">
+                <h4>СОЦИАЛЬНЫЕ СЕТИ</h4>
+                <ul class="list-socmedia-ul">
+                    <li>
+                        <a href="#"><img src="../images/Vector (25).png" alt="img"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (26).png" alt="img"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (27).png" alt="img"></a>
+                    <li>
+                        <a href="#"><img src="../images/Vector (28).png" alt="img"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (29).png" alt="img"></a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- section partner -->
+
+        <section class="partner">
+            <h2>
+                АССОЦИАЦИЯ ПРИГЛАШАЕТ К СОТРУДНИЧЕСТВУ
+            </h2>
+
+            <div class="partner-block">
+                <div class="partner-block__item">
+                    <h4>
+                        ТИТУЛЬНОЕ СПОНСОРСТВО
+                    </h4>
+
+                    <p>
+                        Станьте главным партнёром престижных соревнований и получите максимальную видимость бренда. Ваше
+                        название будет размещено во всех официальных материалах, на баннерах арены и в телевизионных
+                        трансляциях. Эксклюзивные права на использование логотипа турнира в маркетинговых целях и
+                        VIP-обслуживание для ваших гостей.
+                    </p>
+                </div>
+
+                <div class="partner-block__item">
+                    <h4>
+                        РЕКЛАМНОЕ ПАРТНЕРСТВО
+                    </h4>
+
+                    <p>
+                        Разместите рекламу вашей компании на всех площадках Лиги: от создания именных номинаций и призов
+                        до официальных интернет-ресурсов. Каждый формат сотрудничества адаптируется под специфику вашего
+                        бизнеса и маркетинговые цели. Гибкие форматы сотрудничества под любой бюджет.
+                    </p>
+                </div>
+
+                <div class="partner-block__item">
+                    <h4>
+                        ПОДДЕРЖКА ГИМНАСТОК
+                    </h4>
+
+                    <p>
+                        Инвестируйте в будущих чемпионок через персональное спонсорство талантливых спортсменок.
+                        Получите эмоциональную связь с аудиторией через истории успеха ваших подопечных. Участие в
+                        церемониях награждения, совместные фотосессии и интервью создадут позитивный имидж вашего
+                        бренда.
+                    </p>
+                </div>
+
+                <div class="partner-block__item">
+                    <h4>
+                        ПРОМО-ПАРТНЁРСТВО
+                    </h4>
+
+                    <p>
+                        Создайте живой контакт с аудиторией через участие в промо-зоне соревнований. Организуйте
+                        мастер-классы, бьюти-услуги, точки продаж (прически и визаж, мерч, спортивные аксессуары, кофе
+                        корнер). Ваш бренд будет напрямую взаимодействовать с участниками и гостями мероприятия,
+                        создавая яркие впечатления и лояльность.
+                    </p>
+                </div>
+            </div>
+
+            <div class="partner-link">
+                <img src="../images/Frame 427319113.png" alt="img">
+                <p>Свяжитесь с нашим отделом партнёрств по адресу: <a
+                        href="mailto:partners@rgclubsleague.com">partners@rgclubsleague.com</a> — мы разработаем
+                    персональное предложение,
+                    которое максимально эффективно решит ваши задачи продвижения.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- section-low -->
+
+
+        <section class="section-low">
+            <div class="section-low__work">
+                <h4>
+                    Работа со СМИ
+                </h4>
+
+                <p>
+                    Наш отдел по связям с общественностью обеспечивает профессиональную поддержку всех медиа-активностей
+                    Лиги. <br>
+                    Мы предоставляем официальные материалы, организуем интервью с ведущими тренерами и гимнастками, а
+                    также <br> готовим эксклюзивный контент для партнёрских медиа.
+                </p>
+            </div>
+
+            <div class="partner-link low">
+                <img src="../images/Frame 427319114 (4).png" alt="img">
+                <p>По вопросам аккредитации и интервью:: <a
+                        href="mailto:press@rgclubsleague.com">press@rgclubsleague.com</a>
+                </p>
+            </div>
+
+            <div class="mediakit">
+                <h4>
+                    МЕДИА КИТ
+                </h4>
+
+                <div class="mediakit__files">
+                    <p>
+                        Логотип: <a href="" download="">Скачать файл &#8595; </a>
+                    </p>
+
+                    <p>
+                        Брендбук: <a href="" download="">Скачать файл &#8595; </a>
+                    </p>
+                </div>
+
+                <h6>
+                    Использование допускается при соблюдении бренд-стандарта и с указанием источника: © Международная
+                    Лига по художественной гимнастике.
+                </h6>
+            </div>
+
+            <h2>
+                АССОЦИАЦИЯ ПРИВЕТСТВУЕТ УЧАСТИЕ НОВЫХ КЛУБОВ, ТРЕНЕРОВ, СПОРТСМЕНОВ
+            </h2>
+        </section>
+
+        <!-- RED BLOCK -->
+
+        <section class="coonect">
+            <div class="coonect-wrapper">
+                <div class="coonect-img">
+                    <img src="../images/_Слой_1.png" alt="img">
+                </div>
+
+                <div class="coonect-text">
+                    <h3>Хочешь В ЛИГУ?</h3>
+                    <h4>ПРИСОЕДИНЯЙСЯ ПРЯМО СЕЙЧАС!</h4>
+                    <a href="../pages/personal-account.html"> ЗАРЕГИСТРИРОВАТЬСЯ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- <button onclick="topFunction()" id="myBtn" class="scroll-top-btn" title="Наверх">
+            &#8593;
+        </button> -->
+    </main>
+
+    <!-- футер -->
+
+    <footer class="footer">
+        <div class="footer__top">
+            <ul class="footer__nav">
+                <li><a href="../pages/about.html" class="footer__link">О нас</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+                <li><a href="../pages/cooperation.html" class="footer__link">Партнеры</a></li>
+                <li><a href="../pages/main-events_and_competition.html" class="footer__link">События и соревнования</a></li>
+                <li><a href="../pages/team.html" class="footer__link">Сборная</a></li>
+                <li><a href="../pages/News.html" class="footer__link">Новости</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+            </ul>
+
+            <div class="footer__language">
+                <button class="language-btn active">RU</button>
+                <button class="language-btn">EN</button>
+                <button class="language-btn">中文</button>
+            </div>
+        </div>
+
+       <div class="footer__bottom">
+            <div class="footer__legal">
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Пользовательское соглашение
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика конфиденциальности
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика использования персональных данных
+                </a>
+            </div>
+
+            <div class="footer__socmedia">
+                <ul class="list-socmedia">
+                    <li>
+                        <a href="#"><img src="../images/Vector (2).svg" alt="vector11"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (3).svg" alt="vector12"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (7).svg" alt="vector13"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (43).png" alt="vector15" ></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (6).svg" alt="vector14"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            <p>© 2025 Международная Лига клубов по художественной гимнастике. Все права защищены.</p>
+        </div>
+    </footer>
+ <script defer src="../script/js.js"></script>
+</body>
+
+</html>

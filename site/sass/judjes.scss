@@ -1,0 +1,1100 @@
+@import '../sass/Header1.scss';
+@import '../sass/footer.scss';
+
+$white: #E1E8F0;
+$red: #ED1C24;
+$black: #262626;
+$bgr-color: #F5F5F7;
+$inter: 'inter';
+$Oswald: 'Oswald';
+$gold: linear-gradient(180deg, #AD8433, #FFE5A0);
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+.main-judges {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 78px;
+}
+
+.judjes-title {
+    max-width: 1720px;
+    width: 100%;
+    position: relative;
+    margin-top: 36px;
+    justify-self: center;
+
+    h2 {
+        font-weight: 700;
+        font-size: 80px;
+        line-height: 96px;
+        letter-spacing: 1%;
+        text-transform: uppercase;
+        color: #F5F5F7;
+        z-index: 0;
+        top: 0;
+        position: absolute;
+        left: 0;
+        font-family: $Oswald;
+    }
+
+    h1 {
+        font-weight: 700;
+        position: absolute;
+        font-size: 56px;
+        line-height: 64px;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: $black;
+        z-index: 100;
+        top: 48px;
+        left: 0;
+        font-family: $Oswald;
+    }
+}
+
+.main-judges {
+    @media (max-width: 1720px) {
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 20px;
+    }
+
+    @media (max-width: 768px) {
+        padding: 0 16px;
+    }
+
+    @media (max-width: 480px) {
+        padding: 0 12px;
+    }
+
+    .judjes-title {
+        @media (max-width: 1720px) {
+            width: 100%;
+            max-width: 1720px;
+
+            h1, h2 {
+                left: 60px;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            margin-top: 24px;
+
+            h1, h2 {
+                left: 40px;
+            }
+
+            h2 {
+                font-size: 60px;
+                line-height: 72px;
+            }
+
+            h1 {
+                font-size: 42px;
+                line-height: 50px;
+                top: 36px;
+            }
+        }
+
+           @media (max-width: 1024px) {
+            h1, h2 {
+                left: 16px;
+            }
+           }
+
+        @media (max-width: 768px) {
+            margin-top: 16px;
+
+            h2 {
+                font-size: 40px;
+                line-height: 48px;
+            }
+
+            h1 {
+                font-size: 28px;
+                line-height: 32px;
+                top: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h2 {
+                font-size: 32px;
+                line-height: 40px;
+            }
+
+            h1 {
+                font-size: 24px;
+                line-height: 28px;
+                top: 20px;
+            }
+        }
+    }
+}
+
+.main-judges_name {
+    width: 1720px;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 176px;
+
+    .main-judges_name-left {
+        width: 545px;
+        height: 56px;
+        font-family: $inter;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 28px;
+        letter-spacing: 0.2px;
+
+    }
+
+    .main-judges_name-right {
+        a {
+            text-decoration: none;
+            margin-right: 0;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 0;
+            border-top: 1px solid $red;
+            border-bottom: 1px solid $red;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.9s ease;
+
+            &:hover p {
+                color: $red;
+            }
+
+            p {
+                font-family: $inter;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 24px;
+                letter-spacing: 0%;
+                color: $black;
+                transition: all 0.3s ease;
+                position: relative;
+            }
+
+            img {
+                width: 36px;
+                height: auto;
+                display: block;
+                object-fit: cover;
+                transition: all 0.4s ease;
+                opacity: 0.8;
+            }
+        }
+
+    }
+}
+
+.main-judges_name {
+    @media (max-width: 1720px) {
+        width: 100%;
+        max-width: 1720px;
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+        margin-top: 150px;
+        padding: 0 60px;
+    }
+    
+    @media (max-width: 1200px) {
+        padding: 0 40px;
+        margin-top: 110px;
+        
+        .main-judges_name-left {
+            width: 100%;
+            height: auto;
+            font-size: 18px;
+            line-height: 26px;
+        }
+        
+        .main-judges_name-right {
+            width: 100%;
+            
+            a {
+                padding: 14px 0;
+                justify-content: flex-start;
+                
+                p {
+                    font-size: 15px;
+                    line-height: 22px;
+                }
+                
+                img {
+                    width: 32px;
+                }
+            }
+        }
+    }
+    
+    @media (max-width: 1024px) {
+        padding: 0 16px;
+    }
+
+    @media (max-width: 768px) {
+        margin-top: 80px;
+        gap: 24px;
+        
+        .main-judges_name-left {
+            font-size: 16px;
+            line-height: 24px;
+            text-align: center;
+        }
+        
+        .main-judges_name-right {
+            a {
+                padding: 12px 0;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 12px;
+                
+                p {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+                
+                img {
+                    width: 28px;
+                }
+            }
+        }
+    }
+    
+    @media (max-width: 480px) {
+        margin-top: 82px;
+        gap: 20px;
+        
+        .main-judges_name-left {
+            font-size: 14px;
+            line-height: 20px;
+        }
+        
+        .main-judges_name-right {
+            a {
+                padding: 10px 0;
+                gap: 8px;
+                
+                p {
+                    font-size: 12px;
+                    line-height: 16px;
+                }
+                
+                img {
+                    width: 24px;
+                }
+            }
+        }
+    }
+}
+
+// таблийца
+
+:root {
+    --table-width: 1720px;
+    --header-bg: ##F5F5F7;
+    --header-text: #8C8C8C;
+    --row-odd: #ffffff;
+    --row-hover: #E1E8F0;
+    --border-color: #dee2e6;
+    --text-color: #262626;
+    --category-1: #4caf50;
+    --category-2: #2196f3;
+    --category-3: #ff9800;
+    --category-4: #9c27b0;
+    --category-5: #f44336;
+}
+
+.main-judges_table * {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-judges_table {
+    width: 100%;
+    margin-top: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--text-color);
+
+}
+
+.main-judges_table .container {
+    max-width: calc(var(--table-width) + 40px);
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.main-judges_table header {
+    text-align: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.main-judges_table h1 {
+    color: var(--header-bg);
+    margin-bottom: 10px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.main-judges_table h1 i {
+    color: var(--category-2);
+}
+
+.main-judges_table .description {
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    line-height: 1.5;
+}
+
+.main-judges_table .table-container {
+    width: var(--table-width);
+    overflow: auto;
+    border-radius: 10px;
+    background-color: white;
+    margin: 0 auto;
+}
+
+.main-judges_table .judges-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.main-judges_table .judges-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #F5F5F7;
+}
+
+.main-judges_table .judges-table th {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    font-weight: 500;
+    text-align: center;
+    padding: 20px 15px;
+    font-size: 1.1rem;
+    
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    height: 68px;
+}
+
+.main-judges_table .judges-table th:last-child {
+    border-right: none;
+}
+
+.main-judges_table .judges-table th i {
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+.main-judges_table .judges-table td {
+    padding: 16px 15px;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+    text-align: center;
+    height: 62px;
+}
+
+.main-judges_table .judges-table th:nth-child(1),
+.main-judges_table .judges-table td:nth-child(1) {
+    width: 20%;
+    text-align: left;
+    padding-left: 8px;
+}
+
+.main-judges_table .judges-table th:nth-child(2),
+.main-judges_table .judges-table td:nth-child(2) {
+    width: 25%;
+}
+
+.main-judges_table .judges-table th:nth-child(3),
+.main-judges_table .judges-table td:nth-child(3) {
+    width: 25%;
+}
+
+.main-judges_table .judges-table th:nth-child(4),
+.main-judges_table .judges-table td:nth-child(4) {
+    width: 20%;
+}
+
+.main-judges_table .judges-table tbody tr:hover {
+    background-color: var(--row-hover);
+    transition: background-color 0.2s ease;
+}
+
+.main-judges_table .category-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-align: center;
+    min-width: 120px;
+}
+
+.main-judges_table .table-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    width: var(--table-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 10px;
+}
+
+.main-judges_table .stats {
+    display: flex;
+    gap: 20px;
+}
+
+.main-judges_table .stat-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+}
+
+.main-judges_table .legend {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main-judges_table .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+}
+
+.main-judges_table .legend-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.main-judges_table .controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.main-judges_table button {
+    padding: 10px 20px;
+    background-color: #386286;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.main-judges_table button:hover {
+    background-color: #1a252f;
+}
+
+.main-judges_table .judges-table tbody tr {
+    transition: all 0.45s ease;
+
+    &:hover {
+        background-color: #F5F5F7;
+        cursor: pointer;
+    }
+
+    &:active {
+        background-color: #F5F5F7;
+        cursor: pointer;
+        transform: scale(0.98);
+    }
+}
+
+.main-judges_table {
+    @media (max-width: 1720px) and (min-width: 1440px) {
+        width: 100%;
+        max-width: 100%;
+        margin-top: 60px;
+        padding: 0 40px;
+
+        .table-container {
+            width: 100% !important;
+            max-width: 100% !important;
+            overflow: auto;
+        }
+        
+        .judges-table {
+            width: 100%;
+            min-width: 1200px; /* Минимальная ширина для горизонтального скролла */
+            
+            thead {
+                th {
+                    height: 64px;
+                    padding: 18px 14px;
+                    font-size: 16px;
+                    line-height: 24px;
+                    
+                    i {
+                        margin-right: 8px;
+                        font-size: 14px;
+                    }
+                }
+            }
+            
+            td {
+                height: 58px;
+                padding: 16px 14px;
+                font-size: 15px;
+                line-height: 22px;
+            }
+            
+            /* Перераспределение ширины колонок */
+            th:nth-child(1),
+            td:nth-child(1) {
+                width: 32%;
+            }
+            
+            th:nth-child(2),
+            td:nth-child(2) {
+                width: 23%;
+            }
+            
+            th:nth-child(3),
+            td:nth-child(3) {
+                width: 23%;
+            }
+            
+            th:nth-child(4),
+            td:nth-child(4) {
+                width: 22%;
+            }
+        }
+        
+        .category-badge {
+            min-width: 110px;
+            padding: 6px 14px;
+            font-size: 14px;
+            border-radius: 18px;
+        }
+    }
+
+    @media (max-width: 1440px) and (min-width: 1200px) {
+        margin-top: 50px;
+        padding: 0 30px;
+
+        .table-container {
+            width: 100% !important;
+            max-width: 100% !important;
+            max-height: 600px;
+            border-radius: 9px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+        }
+        
+        .judges-table {
+            min-width: 1000px;
+            
+            thead {
+                th {
+                    height: 60px;
+                    padding: 16px 12px;
+                    font-size: 15px;
+                    line-height: 22px;
+                    
+                    i {
+                        margin-right: 6px;
+                        font-size: 13px;
+                    }
+                }
+            }
+            
+            td {
+                height: 54px;
+                padding: 14px 12px;
+                font-size: 14px;
+                line-height: 20px;
+            }
+            
+            th:nth-child(1),
+            td:nth-child(1) {
+                width: 34%;
+            }
+            
+            th:nth-child(2),
+            td:nth-child(2) {
+                width: 22%;
+            }
+            
+            th:nth-child(3),
+            td:nth-child(3) {
+                width: 22%;
+            }
+            
+            th:nth-child(4),
+            td:nth-child(4) {
+                width: 22%;
+            }
+        }
+        
+        .category-badge {
+            min-width: 100px;
+            padding: 5px 12px;
+            font-size: 13px;
+            border-radius: 16px;
+        }
+    }
+
+    @media (max-width: 1200px) {
+        margin-top: 40px;
+        padding: 0 40px;
+        
+        .table-container {
+            width: 100% !important;
+            max-width: 100% !important;
+            height: auto !important;
+            max-height: 500px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        
+        .judges-table {
+            width: 100%;
+            min-width: 800px; 
+            
+            thead {
+                th {
+                    height: 56px;
+                    padding: 16px 12px;
+                    font-size: 14px;
+                    line-height: 20px;
+                    
+                    i {
+                        margin-right: 6px;
+                    }
+                }
+            }
+            
+            td {
+                height: 52px;
+                padding: 14px 12px;
+                font-size: 14px;
+                line-height: 20px;
+            }
+            
+            // Распределение ширины колонок для планшетов
+            th:nth-child(1),
+            td:nth-child(1) {
+                width: 35%;
+            }
+            
+            th:nth-child(2),
+            td:nth-child(2) {
+                width: 20%;
+            }
+            
+            th:nth-child(3),
+            td:nth-child(3) {
+                width: 20%;
+            }
+            
+            th:nth-child(4),
+            td:nth-child(4) {
+                width: 25%;
+            }
+        }
+        
+        .category-badge {
+            min-width: 90px;
+            padding: 5px 10px;
+            font-size: 12px;
+        }
+    }
+
+    @media (max-width: 1024px) { 
+        padding: 0 16px;
+    }
+    
+    @media (max-width: 992px) {
+        .judges-table {
+            th:nth-child(1),
+            td:nth-child(1) {
+                width: 40%;
+            }
+            
+            th:nth-child(2),
+            td:nth-child(2) {
+                width: 20%;
+            }
+            
+            th:nth-child(3),
+            td:nth-child(3) {
+                width: 20%;
+            }
+            
+            th:nth-child(4),
+            td:nth-child(4) {
+                width: 20%;
+            }
+        }
+    }
+    
+    @media (max-width: 768px) {
+        margin-top: 32px;
+        
+        .table-container {
+            max-height: 500px;
+            border-radius: 6px;
+        }
+        
+        .judges-table {
+            thead {
+                th {
+                    height: 48px;
+                    padding: 12px 8px;
+                    font-size: 12px;
+                    line-height: 18px;
+                    
+                    i {
+                        margin-right: 4px;
+                        font-size: 10px;
+                    }
+                }
+            }
+            
+            td {
+                height: 44px;
+                padding: 10px 8px;
+                font-size: 12px;
+                line-height: 18px;
+            }
+            
+            // Компактное распределение для мобильных
+            th:nth-child(1),
+            td:nth-child(1) {
+                width: 45%;
+            }
+            
+            th:nth-child(2),
+            td:nth-child(2) {
+                width: 15%;
+            }
+            
+            th:nth-child(3),
+            td:nth-child(3) {
+                width: 15%;
+            }
+            
+            th:nth-child(4),
+            td:nth-child(4) {
+                width: 25%;
+            }
+        }
+        
+        .category-badge {
+            min-width: 80px;
+            padding: 4px 8px;
+            font-size: 11px;
+            border-radius: 12px;
+        }
+        
+        .table-info {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 16px;
+            margin-top: 16px;
+            width: 100% !important;
+            padding: 0;
+        }
+        
+        .stats {
+            width: 100%;
+            justify-content: space-between;
+        }
+        
+        .legend {
+            width: 100%;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+    }
+    
+    @media (max-width: 480px) {
+        margin-top: 24px;
+        
+        .table-container {
+            max-height: 400px;
+            border-radius: 4px;
+        }
+        
+        .judges-table {
+            min-width: 500px;
+            
+            thead {
+                th {
+                    height: 40px;
+                    padding: 8px 6px;
+                    font-size: 11px;
+                    line-height: 16px;
+                }
+            }
+            
+            td {
+                height: 38px;
+                padding: 8px 6px;
+                font-size: 11px;
+                line-height: 16px;
+            }
+            
+            // Еще более компактное распределение для маленьких экранов
+            th:nth-child(1),
+            td:nth-child(1) {
+                width: 50%;
+            }
+            
+            th:nth-child(2),
+            td:nth-child(2) {
+                width: 15%;
+            }
+            
+            th:nth-child(3),
+            td:nth-child(3) {
+                width: 15%;
+            }
+            
+            th:nth-child(4),
+            td:nth-child(4) {
+                width: 20%;
+            }
+        }
+        
+        .category-badge {
+            min-width: 70px;
+            padding: 3px 6px;
+            font-size: 10px;
+        }
+        
+        .table-info {
+            .stat-item {
+                font-size: 10px;
+            }
+            
+            .legend-item {
+                font-size: 10px;
+            }
+        }
+    }
+    
+    @media (max-width: 375px) {
+        .judges-table {
+            thead {
+                th {
+                    font-size: 10px;
+                    line-height: 14px;
+                }
+            }
+            
+            td {
+                font-size: 10px;
+                line-height: 14px;
+            }
+        }
+        
+        .category-badge {
+            min-width: 60px;
+            font-size: 9px;
+        }
+    }
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(../fonts/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+    font-family: Oswald;
+    src: url(../fonts/Oswald-Medium.ttf);
+}
+
+
+#myBtn.scroll-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 24px;
+    min-width: 50px;
+    height: auto;
+    background: $black;
+    background-size: 200% 200%;
+    color: white;
+    font-family: $inter;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform: translateY(0);
+    opacity: 0;
+    visibility: hidden;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#myBtn.scroll-top-btn {
+    display: none;
+}
+
+#myBtn.scroll-top-btn.show {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+    animation: gradientShift 3s ease infinite, slideIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#myBtn.scroll-top-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow:
+        0 15px 40px rgba(237, 28, 36, 0.5),
+        0 5px 15px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    background: linear-gradient(135deg, #B3151B 0%, #ED1C24 100%);
+
+}
+
+#myBtn.scroll-top-btn:active {
+    transform: translateY(-2px) scale(0.98);
+    box-shadow:
+        0 5px 20px rgba(237, 28, 36, 0.4),
+        0 2px 5px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.1s ease;
+}
+
+#myBtn.scroll-top-btn:focus {
+    outline: none;
+    box-shadow:
+        0 0 0 3px rgba(237, 28, 36, 0.3),
+        0 8px 32px rgba(237, 28, 36, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.scroll-top-icon {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-icon {
+    transform: translateY(-2px);
+}
+
+.scroll-top-text {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-text {
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    #myBtn.scroll-top-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 14px;
+        min-width: 56px;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+    }
+
+    .scroll-top-text {
+        display: none;
+    }
+
+    .scroll-top-icon {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    #myBtn.scroll-top-btn {
+        background: linear-gradient(135deg, #ED1C24 0%, #8A1014 100%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow:
+            0 8px 32px rgba(237, 28, 36, 0.3),
+            0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    #myBtn.scroll-top-btn:hover {
+        background: linear-gradient(135deg, #8A1014 0%, #ED1C24 100%);
+        box-shadow:
+            0 15px 40px rgba(237, 28, 36, 0.4),
+            0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+}

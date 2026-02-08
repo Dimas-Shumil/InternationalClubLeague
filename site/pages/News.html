@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../sass/news.css">
+    <link rel="shortсut icon" href="../images/logo (1).png">
+    <title>Новости</title>
+</head>
+
+<body>
+    <header class="header">
+        <!-- Логотип слева -->
+        <div class="header__logo">
+            <a class="header__logo-link" href="../../index.html">
+                <img src="../images/logo (1).png" alt="Logo">
+            </a>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header__content">
+            <!-- Верх: ЛК + языки + бургер -->
+            <div class="header__top">
+                <a href="../pages/account-login.html" class="header__account">
+                    <img src="../images/User.svg" alt="img">
+                    <span class="header__account-text">Личный кабинет</span>
+                    <span class="header__account-text mobile">Войти</span>
+                </a>
+
+                <div class="header__languages">
+                    <button class="language-btn active">RU</button>
+                    <button class="language-btn">EN</button>
+                    <button class="language-btn">中文</button>
+                </div>
+
+                <!-- Бургер кнопка -->
+                <div class="burger-menu" aria-label="Открыть меню">
+                    <div class="burger-menu__lines">
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                        <span class="burger-menu__line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Навигация для десктопа -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <!-- О нас -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/about.html">О нас</a>
+
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/cooperation.html">Сотрудничество</a></li>
+                            <li><a href="../pages/sovet.html">Экспертный совет</a></li>
+                            <li><a href="../pages/parent-sovet.html">Родительский совет</a></li>
+                            <li><a href="../pages/judges.html">Судьи</a></li>
+                            <li><a href="../pages/clubs2.html">Клубы лиги</a></li>
+                            <li><a href="../pages/Rules.html">Документы</a></li>
+                            <li><a href="../pages/levels.html">Спортивные уровни</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/clubs.html">Клубы</a></li>
+
+                    <!-- Сборная -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/team.html">Сборная</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/team.html">Сборная 2025</a></li>
+                            <li><a href="../pages/team.html">Сборные прошлых лет</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/Ratings.html">Рейтинги</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/Ratings.html">Рейтинг гимнасток</a></li>
+                            <li><a href="../pages/Ratings.html">Рейтинг лиг</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг регионов</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов 2025</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов общ.</a></li>
+                            <li><a href="../pages/club-rating.html">Рейтинг клубов по регионам</a></li>
+                            <li><a href="#">Рейтинг РОФ</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="nav__item dropdown">
+                        <a class="nav__link" href="../pages/main-events_and_competition.html">События и
+                            соревнования</a>
+                        <ul class="dropdown__menu">
+                            <li><a href="../pages/events_and_competitions.html">Календарь мероприятий</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Результаты соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Положение и структура
+                                    соревнований</a></li>
+                            <li><a href="../pages/events_and_competition-open.html">Организаторы соревнований</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Rules.html">Правила</a></li>
+
+                    <!-- Новости -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/News.html">Новости</a></li>
+
+                    <!-- Контакты -->
+                    <li class="nav__item"><a class="nav__link" href="../pages/Contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (полноэкранное) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <div class="mobile-menu__header">
+                <!-- Навигация в мобильном меню -->
+                <ul class="mobile-nav__list">
+                    <!-- О нас -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/about.html">
+                            О нас
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/cooperation.html">Сотрудничество</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/sovet.html">Экспертный совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/parent-sovet.html">Родительский совет</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/judges.html">Судьи</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/clubs2.html">Клубы лиги</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Rules.html">Документы</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/levels.html">Спортивные уровни</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Клубы -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/clubs.html">Клубы</a>
+                    </li>
+
+                    <!-- Сборная -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/team.html">
+                            Сборная
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборная
+                                        2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/team.html">Сборные
+                                        прошлых лет</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Рейтинги -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="../pages/Ratings.html">
+                            Рейтинги
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/Ratings.html">Рейтинг
+                                        гимнасток</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        лиг</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        регионов</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов 2025</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов общ.</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/club-rating.html">Рейтинг
+                                        клубов по регионам</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link" href="#">Рейтинг
+                                        РОФ</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- События и соревнования -->
+                    <li class="mobile-nav__item" data-dropdown>
+                        <a class="mobile-nav__link has-dropdown" href="..pages/main-events_and_competition.html">
+                            События и соревнования
+                        </a>
+                        <div class="mobile-dropdown">
+                            <ul class="mobile-dropdown__list">
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competitions.html">Календарь
+                                        мероприятий</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Результаты
+                                        соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Положение и
+                                        структура соревнований</a></li>
+                                <li class="mobile-dropdown__item"><a class="mobile-dropdown__link"
+                                        href="../pages/events_and_competition-open.html">Организаторы
+                                        соревнований</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <!-- Правила -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Rules.html">Правила</a>
+                    </li>
+
+                    <!-- Новости -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/News.html">Новости</a>
+                    </li>
+
+                    <!-- Контакты -->
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="../pages/Contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Нижняя часть мобильного меню -->
+            <div class="mobile-menu__actions">
+                <a href="../pages/account-login.html" class="mobile-account">
+                    <img src="../images/Icon (1).png" alt="img">
+                    <span>Личный кабинет</span>
+                </a>
+
+                <div class="mobile-languages">
+                    <button class="mobile-language-btn active">RU</button>
+                    <button class="mobile-language-btn">EN</button>
+                    <button class="mobile-language-btn">中文</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="news-title">
+            <h2>НОВОСТИ</h2>
+            <h1>НОВОСТИ</h1>
+        </div>
+
+        <section class="section-one">
+            <div class="section-one__left">
+                <article class="section-one__left-block">
+                    <a href="../pages/news1.html" class="section-one__link" aria-label="Открыть"></a>
+
+                    <div class="section-one__left-block__img">
+                        <img src="../images/1c8fa1e664e2f9c582a28299cc4637b4a4fc91d8.png" alt="img">
+                    </div>
+                    <div class="section-one__left-block__text">
+                        <h5>13.08.2025</h5>
+                        <h4>Состоялось Гран-При клубов мира Международной клубной <br>лиги  в Китае</h4>
+                        <p>С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при
+                            клубов мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».</p>
+                    </div>
+                </article>
+
+                <article class="section-one__left-block">
+                    <a href="../pages/news1.html" class="section-one__link" aria-label="Открыть"></a>
+
+                    <div class="section-one__left-block__img">
+                        <img src="../images/Mask group (6).png" alt="img">
+                    </div>
+                    <div class="section-one__left-block__text">
+                        <h5>13.08.2025</h5>
+                        <h4>Лучшие из лучших: Церемония награждения Клубной Лиги <br>2025</h4>
+                        <p>26 мая 2025 года в Общественной палате Российской Федерации прошла вторая ежегодная церемония
+                            награждения Клубной Лиги по художественной гимнастике.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="section-one__left-block">
+                    <a href="../pages/news1.html" class="section-one__link" aria-label="Открыть"></a>
+
+                    <div class="section-one__left-block__img">
+                        <img src="../images/image 65.png" alt="img">
+                    </div>
+                    <div class="section-one__left-block__text">
+                        <h5>22.08.2025</h5>
+                        <h4>14-й Zhongling Cup в Гуанчжоу: гимнастика, культура и международное единство</h4>
+                        <p>С 15 по 17 августа в Гуанчжоу (Китай) прошёл 14-й Zhongling Cup — крупный международный
+                            турнир по художественной гимнастике в рамках Международной Клубной Лиги.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-one__adv">
+                <div class="section-one__adv-block">
+                    <h3>РЕКЛАМНЫЙ <br> БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+
+                <div class="section-one__adv-block">
+                    <h3>РЕКЛАМНЫЙ <br>БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- section two -->
+
+        <section class="section-two">
+            <div class="section-two__container">
+
+                <article class="section-two__card">
+                    <a href="../pages/news1.html" class="section-two__link" aria-label="Открыть"></a>
+
+                    <div class="section-two__image">
+                        <img src="../images/image 66.png" alt="img">
+                    </div>
+
+                    <span class="section-two__date">13.08.2025</span>
+
+                    <h3 class="section-two__title">
+                        Состоялось Гран-При клубов мира Международной клубной лиги в Китае
+                    </h3>
+
+                    <p class="section-two__text">
+                        С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при клубов
+                        мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                    </p>
+                </article>
+
+                <article class="section-two__card">
+                    <a href="../pages/news1.html" class="section-two__link" aria-label="Открыть"></a>
+
+                    <div class="section-two__image">
+                        <img src="../images/image 67.png" alt="img">
+                        <img src="../images/image 68.png" alt="img">
+                    </div>
+
+                    <span class="section-two__date">19.09.2025</span>
+
+                    <h3 class="section-two__title">
+                        Состоялось гран-при клубов мира международной клубной лиги в китае
+                    </h3>
+
+                    <p class="section-two__text">
+                        С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при клубов
+                        мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                    </p>
+                </article>
+
+                <article class="section-two__card">
+                    <a href="../pages/news1.html" class="section-two__link" aria-label="Открыть"></a>
+
+                    <div class="section-two__image">
+                        <img src="../images/image 66 (1).png" alt="img">
+                    </div>
+
+                    <span class="section-two__date">19.09.2025</span>
+
+                    <h3 class="section-two__title">
+                        Состоялось гран-при клубов мира международной клубной лиги в китае
+                    </h3>
+
+                    <p class="section-two__text">
+                        С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при клубов
+                        мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                    </p>
+                </article>
+
+                <article class="section-two__card">
+                    <a href="../pages/news1.html" class="section-two__link" aria-label="Открыть"></a>
+
+                    <div class="section-two__image">
+                        <img src="../images/image 67 (1).png" alt="img">
+                    </div>
+
+                    <span class="section-two__date">19.09.2025</span>
+
+                    <h3 class="section-two__title">
+                        Состоялось гран-при клубов мира международной клубной лиги в китае
+                    </h3>
+
+                    <p class="section-two__text">
+                        С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при клубов
+                        мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                    </p>
+                </article>
+
+                <article class="section-two__card">
+                    <a href="../pages/news1.html" class="section-two__link" aria-label="Открыть"></a>
+
+                    <div class="section-two__image">
+                        <img src="../images/telegram-cloud-photo-size-2-5400066363151743495-y 1.png" alt="img">
+                        <img src="../images/telegram-cloud-photo-size-2-5400066363151743495-y 2.png" alt="img">
+                    </div>
+
+                    <span class="section-two__date">19.09.2025</span>
+
+                    <h3 class="section-two__title">
+                        Состоялось гран-при клубов мира международной клубной лиги в китае
+                    </h3>
+
+                    <p class="section-two__text">
+                        С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при клубов
+                        мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                    </p>
+                </article>
+
+                <article class="section-two__card">
+                    <a href="../pages/news1.html" class="section-two__link" aria-label="Открыть"></a>
+
+                    <div class="section-two__image">
+                        <img src="../images/telegram-cloud-photo-size-2-5400066363151743498-y 1.png" alt="img">
+                    </div>
+
+                    <span class="section-two__date">19.09.2025</span>
+
+                    <h3 class="section-two__title">
+                        Состоялось гран-при клубов мира международной клубной лиги в китае
+                    </h3>
+
+                    <p class="section-two__text">
+                        С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при клубов
+                        мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- section three -->
+
+        <section class="section-three">
+            <div class="section-three__left">
+                <article class="section-three__left-block">
+                    <a href="../pages/news1.html" class="section-three__link" aria-label="Открыть"></a>
+
+                    <div class="section-three__left-block__img">
+                        <img src="../images/ZHULDYZ CUP 2025_ 10-й юбилейный турнир в Астане и вступление в Международную Клубную Лигу.png"
+                            alt="img">
+                    </div>
+                    <div class="section-three__left-block__text">
+                        <h5>13.08.2025</h5>
+                        <h4>ZHULDYZ CUP 2025: 10-й юбилейный турнир в Астане и вступление в Международную Клубную Лигу
+                        </h4>
+                        <p>10-й юбилейный международный турнир по художественной гимнастике ZHULDYZ CUP впервые прошёл в
+                            статусе этапа Международной Клубной Лиги</p>
+                    </div>
+                </article>
+
+                <article class="section-three__left-block">
+                    <a href="../pages/news1.html" class="section-three__link" aria-label="Открыть"></a>
+
+                    <div class="section-three__left-block__img">
+                        <img src="../images/image 65 (1).png" alt="img">
+                    </div>
+                    <div class="section-three__left-block__text">
+                        <h5>13.08.2025</h5>
+                        <h4>Состоялось Гран-При клубов мира Международной клубной лиги в Китае</h4>
+                        <p>С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при
+                            клубов мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                        </p>
+                    </div>
+                </article>
+
+                <article class="section-three__left-block">
+                    <a href="../pages/news1.html" class="section-three__link" aria-label="Открыть"></a>
+
+                    <div class="section-three__left-block__img">
+                        <img src="../images/image 65 (2).png" alt="img">
+                    </div>
+                    <div class="section-three__left-block__text">
+                        <h5>13.08.2025</h5>
+                        <h4>Состоялось Гран-При клубов мира Международной клубной лиги в Китае
+                        </h4>
+                        <p>С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при
+                            клубов мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                        </p>
+                    </div>
+                </article>
+
+                <article class="section-three__left-block">
+                    <a href="../pages/news1.html" class="section-three__link" aria-label="Открыть"></a>
+
+                    <div class="section-three__left-block__img">
+                        <img src="../images/Mask group (7).png" alt="img">
+                    </div>
+
+                    <div class="section-three__left-block__text">
+                        <h5>13.08.2025</h5>
+                        <h4>Состоялось Гран-При клубов мира Международной клубной лиги в Китае
+                        </h4>
+                        <p>С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при
+                            клубов мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                        </p>
+                    </div>
+                </article>
+
+                <article class="section-three__left-block">
+                    <a href="../pages/news1.html" class="section-three__link" aria-label="Открыть"></a>
+
+                    <div class="section-three__left-block__img">
+                        <img src="../images/Mask group (8).png" alt="img">
+                    </div>
+                    <div class="section-three__left-block__text">
+                        <h5>13.08.2025</h5>
+                        <h4>Состоялось Гран-При клубов мира Международной клубной лиги в Китае
+                        </h4>
+                        <p>С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при
+                            клубов мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+
+
+            <div class="section-three__adv">
+                <div class="section-three__adv-block">
+                    <h3>РЕКЛАМНЫЙ <br> БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+
+                <div class="section-three__adv-block">
+                    <h3>РЕКЛАМНЫЙ <br>БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+
+                <div class="section-three__adv-block">
+                    <h3>РЕКЛАМНЫЙ БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+
+                <div class="section-three__adv-block">
+                    <h3>РЕКЛАМНЫЙ БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- section four -->
+
+        <section class="section-four">
+            <div class="section-four__left">
+                <article class="section-four-card">
+                    <a href="../pages/news1.html" class="section-four__link" aria-label="Открыть"></a>
+
+                    <div class="section-four__image">
+                        <img src="../images/1c8fa1e664e2f9c582a28299cc4637b4a4fc91d8.png" alt="img">
+                    </div>
+
+                    <span class="section-four__date">13.08.2025</span>
+
+                    <h3 class="section-four__title">
+                        Состоялось Гран-При клубов мира Международной клубной лиги в Китае
+                    </h3>
+
+                    <p class="section-four__text">
+                        С 7 по 10 августа в Пекине (КНР) в рамках Международной клубной лиги прошёл этап Гран-при клубов
+                        мира по художественной гимнастике «RGC CUP Rhythmic Gymnastics Grand Prix».
+                    </p>
+                </article>
+
+                <button type="button">
+                    <p>Больше новостей</p>
+                    <img src="../images/Frame 427319377.png" alt="img">
+                </button>
+            </div>
+
+            <div class="section-four__adv">
+                <div class="section-four__adv-block">
+                    <h3>РЕКЛАМНЫЙ <br>БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+
+                <div class="section-four__adv-block">
+                    <h3>РЕКЛАМНЫЙ <br> БАННЕР</h3>
+                    <h4>Заголовок</h4>
+                    <p>
+                        Светло серый текст
+                    </p>
+                    <a href="#">
+                        ССЫЛКА >
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- <button onclick="topFunction()" id="myBtn" class="scroll-top-btn" title="Наверх">
+            &#8593;
+        </button> -->
+    </main>
+
+    <!-- футер -->
+
+    <footer class="footer">
+        <div class="footer__top">
+            <ul class="footer__nav">
+                <li><a href="../pages/about.html" class="footer__link">О нас</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+                <li><a href="../pages/cooperation.html" class="footer__link">Партнеры</a></li>
+                <li><a href="../pages/main-events_and_competition.html" class="footer__link">События и соревнования</a></li>
+                <li><a href="../pages/team.html" class="footer__link">Сборная</a></li>
+                <li><a href="../pages/News.html" class="footer__link">Новости</a></li>
+                <li><a href="../pages/Contacts.html" class="footer__link">Контакты</a></li>
+            </ul>
+
+            <div class="footer__language">
+                <button class="language-btn active">RU</button>
+                <button class="language-btn">EN</button>
+                <button class="language-btn">中文</button>
+            </div>
+        </div>
+
+       <div class="footer__bottom">
+            <div class="footer__legal">
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Пользовательское соглашение
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика конфиденциальности
+                </a>
+                <a href="#" class="footer__legal-link">
+                    <img src="../images/qwert.svg" alt="pdf">
+                    Политика использования персональных данных
+                </a>
+            </div>
+
+            <div class="footer__socmedia">
+                <ul class="list-socmedia">
+                    <li>
+                        <a href="#"><img src="../images/Vector (2).svg" alt="vector11"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (3).svg" alt="vector12"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (7).svg" alt="vector13"></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (43).png" alt="vector15" ></a>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/Vector (6).svg" alt="vector14"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            <p>© 2025 Международная Лига клубов по художественной гимнастике. Все права защищены.</p>
+        </div>
+    </footer>
+ <script defer src="../script/js.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,842 @@
+@import '../sass/Header1.scss';
+@import '../sass/footer.scss';
+
+$white: #E1E8F0;
+$red: #ED1C24;
+$black: #262626;
+$bgr-color: #F5F5F7;
+$inter: 'inter';
+$colorBlue: #0080C7;
+$blak: #262626;
+$Oswald: 'Oswald';
+$gold: linear-gradient(180deg, #AD8433, #FFE5A0);
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+.main-clubs1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .clubs-title {
+        width: 1720px;
+        position: relative;
+        margin-top: 36px;
+
+        h2 {
+            font-weight: 700;
+            font-size: 80px;
+            line-height: 96px;
+            letter-spacing: 1%;
+            text-transform: uppercase;
+            color: #F5F5F7;
+            z-index: 0;
+            top: 0;
+            position: absolute;
+            left: 0;
+            font-family: $Oswald;
+        }
+
+        h1 {
+            font-weight: 700;
+            position: absolute;
+            font-size: 56px;
+            line-height: 64px;
+            letter-spacing: 0%;
+            text-transform: uppercase;
+            color: $black;
+            z-index: 100;
+            top: 48px;
+            left: 0;
+            font-family: $Oswald;
+        }
+    }
+
+    .clubs-title {
+        @media (max-width: 1720px) {
+            width: 100%;
+            max-width: 1720px;
+
+            h1,
+            h2 {
+                padding: 0 60px;
+            }
+        }
+
+
+
+        @media (max-width: 1200px) {
+            margin-top: 24px;
+
+            h1,
+            h2 {
+                padding: 0 40px;
+            }
+
+            h2 {
+                font-size: 60px;
+                line-height: 72px;
+
+            }
+
+            h1 {
+                font-size: 42px;
+                line-height: 50px;
+                top: 36px;
+
+            }
+        }
+
+        @media (max-width: 1024px) {
+
+            h1,
+            h2 {
+                padding: 0 16px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            margin-top: 16px;
+
+            h2 {
+                font-size: 40px;
+                line-height: 48px;
+            }
+
+            h1 {
+                font-size: 28px;
+                line-height: 32px;
+                top: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h2 {
+                font-size: 32px;
+                line-height: 40px;
+                padding-left: 12px;
+            }
+
+            h1 {
+                font-size: 24px;
+                line-height: 28px;
+                top: 20px;
+            }
+        }
+    }
+
+    .aboutClubs1 {
+        width: 1720px;
+        margin-top: 115px;
+        margin-bottom: 32px;
+
+        .aboutClubs1-text {
+            font-family: $inter;
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 28px;
+            letter-spacing: 0%;
+            margin-top: 64px;
+            margin-bottom: 32px;
+            color: $black;
+        }
+
+        .aboutClubs1-text2 {
+            font-family: $inter;
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 28px;
+            letter-spacing: 0%;
+            vertical-align: middle;
+            color: #8C8C8C;
+        }
+    }
+
+    .aboutClubs1 {
+        @media (max-width: 1720px) {
+            width: 100%;
+            max-width: 1720px;
+            padding: 0 60px;
+        }
+
+        @media (max-width: 1440px) {
+            padding: 0 60px;
+        }
+
+        @media (max-width: 1200px) {
+            margin-top: 64px;
+            margin-bottom: 24px;
+            padding: 0 40px;
+
+            .aboutClubs1-text {
+                font-size: 18px;
+                line-height: 24px;
+                margin-top: 48px;
+                margin-bottom: 24px;
+            }
+
+            .aboutClubs1-text2 {
+                font-size: 18px;
+                line-height: 24px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            padding: 0 16px;
+        }
+
+        @media (max-width: 768px) {
+            margin-top: 48px;
+            margin-bottom: 20px;
+
+            .aboutClubs1-text {
+                font-size: 16px;
+                line-height: 22px;
+                margin-top: 32px;
+                margin-bottom: 20px;
+            }
+
+            .aboutClubs1-text2 {
+                font-size: 16px;
+                line-height: 22px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .aboutClubs1-text {
+                font-size: 14px;
+                line-height: 20px;
+                margin-top: 24px;
+                margin-bottom: 16px;
+            }
+
+            .aboutClubs1-text2 {
+                font-size: 14px;
+                line-height: 20px;
+            }
+        }
+    }
+
+
+    // section club list
+
+    .clubs-list1 {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 1720px;
+        height: auto;
+        margin: 0 auto;
+        gap: 40px;
+        margin-top: 32px;
+
+        .clubs-list1_left {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 552px;
+            height: auto;
+
+
+
+            .clubs-list1_left-russia {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+                margin-bottom: 32px;
+
+                img {
+                    width: 32px;
+                    height: 32px;
+                    object-fit: contain;
+                    display: block;
+                }
+
+                .clubs-list1_left-russia_name {
+                    font-family: $inter;
+                    font-weight: 700;
+                    font-size: 24px;
+                    line-height: 32px;
+                    letter-spacing: 0%;
+                    text-transform: uppercase;
+                    color: $colorBlue;
+                }
+            }
+
+            .clubs-list1_left-alfavit {
+                .clubs-list1_left-alfavit_text {
+                    font-family: $inter;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    color: $blak;
+                }
+            }
+
+            .clubs-list1_left-search {
+                position: relative;
+                margin-top: 32px;
+                margin-bottom: 32px;
+                width: 100%;
+
+                .search-input {
+                    width: 100%;
+                    padding: 10px 16px 10px 48px;
+                    border: 1px solid #8C8C8C;
+                    font-size: 16px;
+                    transition: all 0.3s ease;
+                    outline: none;
+                    background-image: url(../images/Ellipse.png);
+                    background-repeat: no-repeat;
+                    background-position: 15px center;
+                    background-size: 16px;
+                    background-size: 16px;
+                    background-color: #F5F5F7;
+                    font-family: $inter;
+                    border-radius: 8px;
+
+                    &::placeholder {
+                        color: $black;
+                        font-family: sans-serif;
+                        font-weight: 600;
+                        font-size: 16px;
+                        line-height: 20px;
+                        letter-spacing: 0.38px;
+                    }
+
+                    &:focus {
+                        border-color: #3498db;
+                        box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+                    }
+                }
+
+                .search-icon {
+                    position: absolute;
+                    left: 22px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    color: #95a5a6;
+                    font-size: 18px;
+                    transition: color 0.3s ease;
+                }
+            }
+
+            .clubs-list1_left-spisok {
+                margin-top: -24px;
+                .clubs-list1_left-spisok-h3 {
+                    font-family: $inter;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    margin-top: 20px;
+                    margin-bottom: 8px;
+                    color: $black;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    margin-bottom: 4px;
+                    color: $black;
+                    font-family: $inter;
+                }
+            }
+        }
+
+        .clubs-list1_right {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 712px;
+            height: auto;
+            margin-right: 278px;
+
+
+            .clubs-list1_left {
+                width: 100%;
+
+                .clubs-list1_left-spisok-h3 {
+                    font-family: $inter;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    margin-top: 20px;
+                    margin-bottom: 8px;
+                    color: $black;
+                    margin-top: -4px;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    margin-bottom: 4px;
+                    color: $black;
+                    font-family: $inter;
+                }
+
+            }
+        }
+
+        @media (max-width: 1720px) {
+            padding: 0 60px;
+        }
+
+        @media (max-width: 1440px) {
+            padding: 0 60px;
+        }
+
+        @media (max-width: 1200px) {
+            padding: 0 40px;
+        }
+
+        @media (max-width: 1024px) {
+            max-width: calc(100% - 48px);
+            flex-direction: column;
+            gap: 48px;
+            padding: 0;
+
+            .clubs-list1_left,
+            .clubs-list1_right {
+                max-width: 100%;
+            }
+
+            .clubs-list1_left-search {
+                .search-input {
+                    font-size: 15px;
+                    padding: 14px 20px 14px 48px;
+
+                    &::placeholder {
+                        font-size: 13px;
+                    }
+                }
+            }
+
+            .clubs-list1_left-spisok {
+                .clubs-list1_left-spisok-h3 {
+                    font-size: 15px;
+                    line-height: 22px;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-size: 15px;
+                    line-height: 22px;
+                }
+            }
+        }
+
+        // Мобильный (480px - 767px)
+        @media (max-width: 767px) {
+            max-width: calc(100% - 32px);
+            gap: 32px;
+
+            .clubs-list1_left-russia {
+                .clubs-list1_left-russia_name {
+                    font-size: 20px;
+                    line-height: 28px;
+                }
+            }
+
+            .clubs-list1_left-alfavit {
+                .clubs-list1_left-alfavit_text {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+            }
+
+            .clubs-list1_left-search {
+                margin-top: 24px;
+                margin-bottom: 24px;
+
+                .search-input {
+                    font-size: 14px;
+                    padding: 12px 16px 12px 44px;
+
+                    &::placeholder {
+                        font-size: 12px;
+                    }
+                }
+
+                .search-icon {
+                    left: 16px;
+                    font-size: 16px;
+                }
+            }
+
+            .clubs-list1_left-spisok {
+                .clubs-list1_left-spisok-h3 {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+            }
+        }
+
+        // Маленький мобильный (до 479px)
+        @media (max-width: 479px) {
+            max-width: calc(100% - 24px);
+            gap: 24px;
+
+            .clubs-list1_left-russia {
+                margin-bottom: 24px;
+
+                .clubs-list1_left-russia_name {
+                    font-size: 18px;
+                    line-height: 24px;
+                }
+            }
+
+            .clubs-list1_left-alfavit {
+                .clubs-list1_left-alfavit_text {
+                    font-size: 12px;
+                    line-height: 18px;
+                }
+            }
+
+            .clubs-list1_left-search {
+                .search-input {
+                    font-size: 13px;
+                    padding: 11px 14px 11px 40px;
+
+                    &::placeholder {
+                        font-size: 11px;
+                    }
+                }
+            }
+
+            .clubs-list1_left-spisok {
+                .clubs-list1_left-spisok-h3 {
+                    font-size: 13px;
+                    line-height: 18px;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-size: 12px;
+                    line-height: 18px;
+                }
+            }
+        }
+    }
+
+
+    @media (max-width: 1024px) {
+        .clubs-list1 {
+            max-width: calc(100% - 40px);
+            flex-direction: column;
+            gap: 48px;
+
+            .clubs-list1_left,
+            .clubs-list1_right {
+                max-width: 100%;
+            }
+
+            .clubs-list1_left-search {
+                .search-input {
+                    font-size: 15px;
+                    padding: 14px 20px 14px 48px;
+
+                    &::placeholder {
+                        font-size: 13px;
+                    }
+                }
+            }
+
+            .clubs-list1_left-spisok {
+                .clubs-list1_left-spisok-h3 {
+                    font-size: 15px;
+                    line-height: 22px;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-size: 15px;
+                    line-height: 22px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        .clubs-list1 {
+            max-width: calc(100% - 24px);
+            gap: 32px;
+
+            .clubs-list1_left-russia {
+                .clubs-list1_left-russia_name {
+                    font-size: 20px;
+                    line-height: 28px;
+                }
+            }
+
+            .clubs-list1_left-alfavit {
+                .clubs-list1_left-alfavit_text {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+            }
+
+            .clubs-list1_left-search {
+                margin-top: 24px;
+                margin-bottom: 24px;
+
+                .search-input {
+                    font-size: 14px;
+                    padding: 12px 16px 12px 44px;
+
+                    &::placeholder {
+                        font-size: 12px;
+                    }
+                }
+
+                .search-icon {
+                    left: 16px;
+                    font-size: 16px;
+                }
+            }
+
+            .clubs-list1_left-spisok {
+                .clubs-list1_left-spisok-h3 {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 480px) {
+        .clubs-list1 {
+            max-width: calc(100% - 24px);
+            gap: 24px;
+
+            .clubs-list1_left-russia {
+                margin-bottom: 24px;
+
+                .clubs-list1_left-russia_name {
+                    font-size: 18px;
+                    line-height: 24px;
+                }
+            }
+
+            .clubs-list1_left-alfavit {
+                .clubs-list1_left-alfavit_text {
+                    font-size: 12px;
+                    line-height: 18px;
+                }
+            }
+
+            .clubs-list1_left-search {
+                .search-input {
+                    font-size: 13px;
+                    padding: 11px 14px 11px 40px;
+
+                    &::placeholder {
+                        font-size: 11px;
+                    }
+                }
+            }
+
+            .clubs-list1_left-spisok {
+                .clubs-list1_left-spisok-h3 {
+                    font-size: 13px;
+                    line-height: 18px;
+                }
+
+                .clubs-list1_left-spisok-p {
+                    font-size: 12px;
+                    line-height: 18px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 375px) {
+        .clubs-list1 {
+            max-width: calc(100% - 24px);
+        }
+    }
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(../fonts/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+    font-family: Oswald;
+    src: url(../fonts/Oswald-Medium.ttf);
+}
+
+#myBtn.scroll-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 24px;
+    min-width: 50px;
+    height: auto;
+    background: $black;
+    background-size: 200% 200%;
+    color: white;
+    font-family: $inter;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform: translateY(0);
+    opacity: 0;
+    visibility: hidden;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#myBtn.scroll-top-btn {
+    display: none;
+}
+
+#myBtn.scroll-top-btn.show {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+    animation: gradientShift 3s ease infinite, slideIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#myBtn.scroll-top-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow:
+        0 15px 40px rgba(237, 28, 36, 0.5),
+        0 5px 15px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    background: linear-gradient(135deg, #B3151B 0%, #ED1C24 100%);
+
+}
+
+#myBtn.scroll-top-btn:active {
+    transform: translateY(-2px) scale(0.98);
+    box-shadow:
+        0 5px 20px rgba(237, 28, 36, 0.4),
+        0 2px 5px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.1s ease;
+}
+
+#myBtn.scroll-top-btn:focus {
+    outline: none;
+    box-shadow:
+        0 0 0 3px rgba(237, 28, 36, 0.3),
+        0 8px 32px rgba(237, 28, 36, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.scroll-top-icon {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-icon {
+    transform: translateY(-2px);
+}
+
+.scroll-top-text {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+#myBtn.scroll-top-btn:hover .scroll-top-text {
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    #myBtn.scroll-top-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 14px;
+        min-width: 56px;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+    }
+
+    .scroll-top-text {
+        display: none;
+    }
+
+    .scroll-top-icon {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    #myBtn.scroll-top-btn {
+        background: linear-gradient(135deg, #ED1C24 0%, #8A1014 100%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow:
+            0 8px 32px rgba(237, 28, 36, 0.3),
+            0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    #myBtn.scroll-top-btn:hover {
+        background: linear-gradient(135deg, #8A1014 0%, #ED1C24 100%);
+        box-shadow:
+            0 15px 40px rgba(237, 28, 36, 0.4),
+            0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+}
